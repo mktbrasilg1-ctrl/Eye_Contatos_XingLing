@@ -1,0 +1,35 @@
+{
+  "cenario": "tecla_rq",
+  "passos": [
+    {
+      "passo": "tecla-r-ligar",
+      "stdout_novo": [
+        "2026-12-05 18:11:04,986 INFO gravando (ffmpeg) em /home/hatch/Videos/ContatoVisual/Gravacoes/2026-12-05-18-11-04-9OTSG-video.mp4",
+        "Gravando em /home/hatch/Videos/ContatoVisual/Gravacoes/2026-12-05-18-11-04-9OTSG-video.mp4 (tecla R para parar)",
+        "2026-12-05 18:11:05,374 INFO pouca luz no ambiente (lum 0.42); acenda mais luz",
+        "2026-12-05 18:11:06,379 INFO pouca luz no ambiente (lum 0.42); acenda mais luz"
+      ]
+    },
+    {
+      "passo": "tecla-r-parar",
+      "stdout_novo": [
+        "2026-12-05 18:11:07,627 INFO gravacao parada: /home/hatch/Videos/ContatoVisual/Gravacoes/2026-12-05-18-11-07-YVK9R.mp4 (103 escritos, 0 descartados)",
+        "Gravacao parada: /home/hatch/Videos/ContatoVisual/Gravacoes/2026-12-05-18-11-07-YVK9R.mp4",
+        "2026-12-05 18:11:07,642 INFO pouca luz no ambiente (lum 0.42); acenda mais luz",
+        "2026-12-05 18:11:08,655 INFO pouca luz no ambiente (lum 0.39); acenda mais luz"
+      ]
+    },
+    {
+      "passo": "tecla-q-sair",
+      "saiu": true,
+      "segundos_ate_sair": 0.05
+    }
+  ],
+  "arquivos_novos": [
+    "2026-12-05-18-11-07-YVK9R.mp4"
+  ],
+  "encerrou": true,
+  "stdout": "2026-12-05 18:11:01,841 INFO Contato Visual 1.2 | camera=0 640x480 threads=1 pular=1 fonte=arquivo\n2026-12-05 18:11:02,094 INFO fonte arquivo aberta: /home/hatch/workspace/repos/Nvidia_Broadcast_XingLing/projeto-contato-visual/teste_video/videos/v04_telefone_tela.mp4\nTeclas (clique na janela antes): C calibrar | G liga/desliga | V modo warp/geometric/overlay/desligado | H reflexo | O oclusao | A/B brilho auto | T temporizar contato | +/- forca | L alcance | M meu modelo | R gravar/parar | K apagar calibracao | I cor da iris | X/D tela dividida | S configuracoes (janela) | E estado do contato (Semi/Full/No) | N contorno do rosto | Q sair (Esc tambem sai)\n2026-12-05 18:11:04,395 INFO pouca luz no ambiente (lum 0.40); acenda mais luz\n2026-12-05 18:11:04,986 INFO gravando (ffmpeg) em /home/hatch/Videos/ContatoVisual/Gravacoes/2026-12-05-18-11-04-9OTSG-video.mp4\nGravando em /home/hatch/Videos/ContatoVisual/Gravacoes/2026-12-05-18-11-04-9OTSG-video.mp4 (tecla R para parar)\n2026-12-05 18:11:05,374 INFO pouca luz no ambiente (lum 0.42); acenda mais luz\n2026-12-05 18:11:06,379 INFO pouca luz no ambiente (lum 0.42); acenda mais luz\n2026-12-05 18:11:07,627 INFO gravacao parada: /home/hatch/Videos/ContatoVisual/Gravacoes/2026-12-05-18-11-07-YVK9R.mp4 (103 escritos, 0 descartados)\nGravacao parada: /home/hatch/Videos/ContatoVisual/Gravacoes/2026-12-05-18-11-07-YVK9R.mp4\n2026-12-05 18:11:07,642 INFO pouca luz no ambiente (lum 0.42); acenda mais luz\n2026-12-05 18:11:08,655 INFO pouca luz no ambiente (lum 0.39); acenda mais luz\n",
+  "erro_main": null,
+  "quando": "2026-12-05 18:11:10"
+}

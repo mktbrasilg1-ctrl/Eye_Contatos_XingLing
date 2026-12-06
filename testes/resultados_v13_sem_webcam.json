@@ -1,0 +1,8 @@
+{
+  "cenario": "sem_webcam",
+  "janela_abriu": true,
+  "encerrou": true,
+  "stdout": "2026-12-05 17:59:49,896 INFO Contato Visual 1.2 | camera=0 640x480 threads=1 pular=1 fonte=webcam\n2026-12-05 17:59:50,211 WARNING camera 0 nao abriu (Nao consegui abrir a camera 0. Feche outros programas que usam a webcam ou tente: iniciar.bat --camera 1)\n\nERRO: Nao consegui abrir nenhuma fonte de video.\n2026-12-05 17:59:50,211 ERROR encerrado: Nao consegui abrir nenhuma fonte de video.\n",
+  "erro_main": "Nao consegui abrir nenhuma fonte de video.",
+  "quando": "2026-12-05 17:59:51"
+}

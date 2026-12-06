@@ -1,0 +1,2592 @@
+{
+  "versao": "1.0",
+  "videos": [
+    {
+      "video": "v01_videoconferencia.mp4",
+      "fps": 25.0,
+      "quadros_total": 500,
+      "resolucao_original": "960x540",
+      "amostrados": 300,
+      "com_rosto": 0,
+      "deteccao_pct": 0.0,
+      "com_rosto_hold_pct": 0.0,
+      "ms_rosto_media": 9.87,
+      "ms_rosto_p90": 12.9,
+      "abertura_olho_media": 0.0,
+      "quadros_olho_fechado_pct": 0.0,
+      "olhar_vertical_graus_media": 0.0,
+      "olhar_horizontal_graus_media": 0.0,
+      "cabeca_graus_media": 0.0,
+      "cabeca_graus_max": 0.0,
+      "rolagem_graus_media": 0.0,
+      "rolagem_graus_max": 0.0,
+      "rolagem_alta_pct": 0.0,
+      "rosto_pequeno_pct": 0.0,
+      "iris_terco_baixo_pct": 0.0,
+      "warp": {
+        "ms_corr_media": 0.0,
+        "ms_corr_p90": 0.0,
+        "ms_total_media": 9.9,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 0.0,
+        "frac_olho_mudou_pct": 0.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 0.0,
+        "lum_olho_depois_media": 0.0,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 0.0,
+        "dist_centro_p90_px": 0.0,
+        "fora_centro_pct": 0.0,
+        "vezes_fora_centro": 0,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 0,
+        "contagem_restante_s": 300.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 0,
+        "luz_media": null,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometric": {
+        "ms_corr_media": 0.0,
+        "ms_corr_p90": 0.0,
+        "ms_total_media": 9.9,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 0.0,
+        "frac_olho_mudou_pct": 0.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 0.0,
+        "lum_olho_depois_media": 0.0,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 0.0,
+        "dist_centro_p90_px": 0.0,
+        "fora_centro_pct": 0.0,
+        "vezes_fora_centro": 0,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 0,
+        "contagem_restante_s": 300.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 0,
+        "luz_media": null,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay": {
+        "ms_corr_media": 0.0,
+        "ms_corr_p90": 0.0,
+        "ms_total_media": 9.9,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 0.0,
+        "frac_olho_mudou_pct": 0.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 0.0,
+        "lum_olho_depois_media": 0.0,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 0.0,
+        "dist_centro_p90_px": 0.0,
+        "fora_centro_pct": 0.0,
+        "vezes_fora_centro": 0,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 0,
+        "contagem_restante_s": 300.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 0,
+        "luz_media": null,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay_claro": {
+        "ms_corr_media": 0.0,
+        "ms_corr_p90": 0.0,
+        "ms_total_media": 9.9,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 0.0,
+        "frac_olho_mudou_pct": 0.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 0.0,
+        "lum_olho_depois_media": 0.0,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 0.0,
+        "dist_centro_p90_px": 0.0,
+        "fora_centro_pct": 0.0,
+        "vezes_fora_centro": 0,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 0,
+        "contagem_restante_s": 300.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 0,
+        "luz_media": null,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay_cor": {
+        "ms_corr_media": 0.0,
+        "ms_corr_p90": 0.0,
+        "ms_total_media": 9.9,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 0.0,
+        "frac_olho_mudou_pct": 0.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 0.0,
+        "lum_olho_depois_media": 0.0,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 0.0,
+        "dist_centro_p90_px": 0.0,
+        "fora_centro_pct": 0.0,
+        "vezes_fora_centro": 0,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 0,
+        "contagem_restante_s": 300.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 0,
+        "luz_media": null,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tempo_teste_s": 3.4
+    },
+    {
+      "video": "v02_olhando_tela.mp4",
+      "fps": 25.0,
+      "quadros_total": 396,
+      "resolucao_original": "960x540",
+      "amostrados": 300,
+      "com_rosto": 300,
+      "deteccao_pct": 100.0,
+      "com_rosto_hold_pct": 100.0,
+      "ms_rosto_media": 7.55,
+      "ms_rosto_p90": 14.86,
+      "abertura_olho_media": 0.56,
+      "quadros_olho_fechado_pct": 0.0,
+      "olhar_vertical_graus_media": -1.52,
+      "olhar_horizontal_graus_media": -12.49,
+      "cabeca_graus_media": 11.73,
+      "cabeca_graus_max": 17.9,
+      "rolagem_graus_media": 5.02,
+      "rolagem_graus_max": 9.6,
+      "rolagem_alta_pct": 0.0,
+      "rosto_pequeno_pct": 0.0,
+      "iris_terco_baixo_pct": 0.0,
+      "warp": {
+        "ms_corr_media": 5.08,
+        "ms_corr_p90": 5.81,
+        "ms_total_media": 12.6,
+        "corrigindo_pct": 100.0,
+        "forca_media": 0.7,
+        "forca_max": 0.7,
+        "diff_olho_media": 3.71,
+        "frac_olho_mudou_pct": 9.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 71.9,
+        "lum_olho_depois_media": 72.5,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 103.68,
+        "dist_centro_p90_px": 131.62,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 300,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.427,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometric": {
+        "ms_corr_media": 2.97,
+        "ms_corr_p90": 3.09,
+        "ms_total_media": 10.5,
+        "corrigindo_pct": 100.0,
+        "forca_media": 0.7,
+        "forca_max": 0.7,
+        "diff_olho_media": 1.95,
+        "frac_olho_mudou_pct": 6.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 71.9,
+        "lum_olho_depois_media": 71.87,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 103.68,
+        "dist_centro_p90_px": 131.62,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 300,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.427,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay": {
+        "ms_corr_media": 4.35,
+        "ms_corr_p90": 5.67,
+        "ms_total_media": 11.9,
+        "corrigindo_pct": 67.3,
+        "forca_media": 0.47,
+        "forca_max": 0.7,
+        "diff_olho_media": 1.99,
+        "frac_olho_mudou_pct": 5.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 71.9,
+        "lum_olho_depois_media": 72.38,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.6,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 1.2,
+        "fade_passos": [
+          13,
+          13
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.4,
+        "fade_entradas_n": 1,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 103.68,
+        "dist_centro_p90_px": 131.62,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 300,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 396,
+        "vezes_claro_auto": 396,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.427,
+        "cor_olho_media_bgr": [
+          58.0,
+          64.2,
+          93.9
+        ]
+      },
+      "overlay_claro": {
+        "ms_corr_media": 4.24,
+        "ms_corr_p90": 5.61,
+        "ms_total_media": 11.8,
+        "corrigindo_pct": 67.3,
+        "forca_media": 0.47,
+        "forca_max": 0.7,
+        "diff_olho_media": 1.99,
+        "frac_olho_mudou_pct": 5.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 71.9,
+        "lum_olho_depois_media": 72.38,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.6,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 1.2,
+        "fade_passos": [
+          13,
+          13
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.4,
+        "fade_entradas_n": 1,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 103.68,
+        "dist_centro_p90_px": 131.62,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 300,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 396,
+        "vezes_claro_auto": 396,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.427,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay_cor": {
+        "ms_corr_media": 3.85,
+        "ms_corr_p90": 5.16,
+        "ms_total_media": 11.4,
+        "corrigindo_pct": 67.3,
+        "forca_media": 0.47,
+        "forca_max": 0.7,
+        "diff_olho_media": 2.67,
+        "frac_olho_mudou_pct": 8.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 71.9,
+        "lum_olho_depois_media": 71.88,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.6,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          13,
+          13
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 103.68,
+        "dist_centro_p90_px": 131.62,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 300,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 396,
+        "vezes_claro_auto": 396,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.427,
+        "cor_olho_media_bgr": [
+          60.7,
+          64.3,
+          91.1
+        ]
+      },
+      "tempo_teste_s": 10.3
+    },
+    {
+      "video": "v03_fone_tela.mp4",
+      "fps": 25.0,
+      "quadros_total": 488,
+      "resolucao_original": "960x540",
+      "amostrados": 300,
+      "com_rosto": 207,
+      "deteccao_pct": 37.3,
+      "com_rosto_hold_pct": 69.0,
+      "ms_rosto_media": 8.34,
+      "ms_rosto_p90": 14.58,
+      "abertura_olho_media": 0.69,
+      "quadros_olho_fechado_pct": 0.0,
+      "olhar_vertical_graus_media": -3.49,
+      "olhar_horizontal_graus_media": -84.39,
+      "cabeca_graus_media": 58.33,
+      "cabeca_graus_max": 61.8,
+      "rolagem_graus_media": 28.79,
+      "rolagem_graus_max": 31.9,
+      "rolagem_alta_pct": 100.0,
+      "rosto_pequeno_pct": 100.0,
+      "iris_terco_baixo_pct": 0.0,
+      "warp": {
+        "ms_corr_media": 2.36,
+        "ms_corr_p90": 2.65,
+        "ms_total_media": 10.7,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 3.61,
+        "frac_olho_mudou_pct": 6.0,
+        "vezes_hold": 95,
+        "lum_olho_antes_media": 77.34,
+        "lum_olho_depois_media": 80.03,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 414,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 7.2,
+        "desloc_iris_y_medio_px": 2.25,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": false,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 73.52,
+        "dist_centro_p90_px": 77.99,
+        "fora_centro_pct": 87.9,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 207,
+        "contagem_restante_s": 291.7,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 50,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.529,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometric": {
+        "ms_corr_media": 2.19,
+        "ms_corr_p90": 2.65,
+        "ms_total_media": 10.5,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 3.61,
+        "frac_olho_mudou_pct": 6.0,
+        "vezes_hold": 95,
+        "lum_olho_antes_media": 77.34,
+        "lum_olho_depois_media": 80.03,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 414,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 7.2,
+        "desloc_iris_y_medio_px": 2.25,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": false,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 73.52,
+        "dist_centro_p90_px": 77.99,
+        "fora_centro_pct": 87.9,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 207,
+        "contagem_restante_s": 291.7,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 50,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.529,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay": {
+        "ms_corr_media": 1.02,
+        "ms_corr_p90": 1.18,
+        "ms_total_media": 9.4,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 2.9,
+        "frac_olho_mudou_pct": 5.0,
+        "vezes_hold": 95,
+        "lum_olho_antes_media": 77.34,
+        "lum_olho_depois_media": 80.18,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 96.6,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.58,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": false,
+        "fade_max": 0.0,
+        "fade_passos": [
+          1,
+          1
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 73.52,
+        "dist_centro_p90_px": 77.99,
+        "fora_centro_pct": 87.9,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 207,
+        "contagem_restante_s": 291.7,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.529,
+        "cor_olho_media_bgr": [
+          65.2,
+          78.3,
+          89.5
+        ]
+      },
+      "overlay_claro": {
+        "ms_corr_media": 0.92,
+        "ms_corr_p90": 1.09,
+        "ms_total_media": 9.3,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 2.9,
+        "frac_olho_mudou_pct": 5.0,
+        "vezes_hold": 95,
+        "lum_olho_antes_media": 77.34,
+        "lum_olho_depois_media": 80.18,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 96.6,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.58,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": false,
+        "fade_max": 0.0,
+        "fade_passos": [
+          1,
+          1
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 73.52,
+        "dist_centro_p90_px": 77.99,
+        "fora_centro_pct": 87.9,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 207,
+        "contagem_restante_s": 291.7,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.529,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay_cor": {
+        "ms_corr_media": 0.87,
+        "ms_corr_p90": 1.09,
+        "ms_total_media": 9.2,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 2.9,
+        "frac_olho_mudou_pct": 5.0,
+        "vezes_hold": 95,
+        "lum_olho_antes_media": 77.34,
+        "lum_olho_depois_media": 80.18,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 96.6,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.58,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": false,
+        "fade_max": 0.0,
+        "fade_passos": [
+          1,
+          1
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 73.52,
+        "dist_centro_p90_px": 77.99,
+        "fora_centro_pct": 87.9,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 207,
+        "contagem_restante_s": 291.7,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.529,
+        "cor_olho_media_bgr": [
+          65.2,
+          78.3,
+          89.5
+        ]
+      },
+      "tempo_teste_s": 5.4
+    },
+    {
+      "video": "v04_telefone_tela.mp4",
+      "fps": 30.0,
+      "quadros_total": 277,
+      "resolucao_original": "960x540",
+      "amostrados": 277,
+      "com_rosto": 277,
+      "deteccao_pct": 100.0,
+      "com_rosto_hold_pct": 100.0,
+      "ms_rosto_media": 7.3,
+      "ms_rosto_p90": 13.45,
+      "abertura_olho_media": 0.52,
+      "quadros_olho_fechado_pct": 0.0,
+      "olhar_vertical_graus_media": -4.41,
+      "olhar_horizontal_graus_media": -0.17,
+      "cabeca_graus_media": 10.49,
+      "cabeca_graus_max": 16.8,
+      "rolagem_graus_media": 10.28,
+      "rolagem_graus_max": 29.3,
+      "rolagem_alta_pct": 10.8,
+      "rosto_pequeno_pct": 0.0,
+      "iris_terco_baixo_pct": 0.0,
+      "warp": {
+        "ms_corr_media": 5.18,
+        "ms_corr_p90": 10.58,
+        "ms_total_media": 12.5,
+        "corrigindo_pct": 95.3,
+        "forca_media": 0.64,
+        "forca_max": 0.7,
+        "diff_olho_media": 2.8,
+        "frac_olho_mudou_pct": 7.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 86.88,
+        "lum_olho_depois_media": 86.91,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 20,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 129.98,
+        "dist_centro_p90_px": 169.31,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 277,
+        "contagem_restante_s": 290.8,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 20,
+        "vezes_claro_auto": 20,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 5,
+        "luz_media": 0.422,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometric": {
+        "ms_corr_media": 2.67,
+        "ms_corr_p90": 2.87,
+        "ms_total_media": 10.0,
+        "corrigindo_pct": 95.3,
+        "forca_media": 0.64,
+        "forca_max": 0.7,
+        "diff_olho_media": 1.58,
+        "frac_olho_mudou_pct": 5.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 86.88,
+        "lum_olho_depois_media": 86.74,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 20,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 129.98,
+        "dist_centro_p90_px": 169.31,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 277,
+        "contagem_restante_s": 290.8,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 20,
+        "vezes_claro_auto": 20,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 5,
+        "luz_media": 0.422,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay": {
+        "ms_corr_media": 4.7,
+        "ms_corr_p90": 5.25,
+        "ms_total_media": 12.0,
+        "corrigindo_pct": 82.3,
+        "forca_media": 0.54,
+        "forca_max": 0.7,
+        "diff_olho_media": 2.15,
+        "frac_olho_mudou_pct": 6.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 86.88,
+        "lum_olho_depois_media": 87.24,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 86.3,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.82,
+        "desloc_iris_y_medio_px": 0.49,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 1.2,
+        "fade_passos": [
+          55,
+          55
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.03,
+        "fade_entradas_n": 3,
+        "fade_entradas_imediatas_n": 2,
+        "dist_centro_media_px": 129.98,
+        "dist_centro_p90_px": 169.31,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 277,
+        "contagem_restante_s": 290.8,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 326,
+        "vezes_claro_auto": 430,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 5,
+        "luz_media": 0.422,
+        "cor_olho_media_bgr": [
+          58.1,
+          71.6,
+          129.0
+        ]
+      },
+      "overlay_claro": {
+        "ms_corr_media": 4.15,
+        "ms_corr_p90": 4.68,
+        "ms_total_media": 11.4,
+        "corrigindo_pct": 82.3,
+        "forca_media": 0.54,
+        "forca_max": 0.7,
+        "diff_olho_media": 2.15,
+        "frac_olho_mudou_pct": 6.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 86.88,
+        "lum_olho_depois_media": 87.24,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 86.3,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.82,
+        "desloc_iris_y_medio_px": 0.49,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 1.2,
+        "fade_passos": [
+          55,
+          55
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.03,
+        "fade_entradas_n": 3,
+        "fade_entradas_imediatas_n": 2,
+        "dist_centro_media_px": 129.98,
+        "dist_centro_p90_px": 169.31,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 277,
+        "contagem_restante_s": 290.8,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 326,
+        "vezes_claro_auto": 430,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 5,
+        "luz_media": 0.422,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay_cor": {
+        "ms_corr_media": 4.44,
+        "ms_corr_p90": 4.79,
+        "ms_total_media": 11.7,
+        "corrigindo_pct": 82.3,
+        "forca_media": 0.54,
+        "forca_max": 0.7,
+        "diff_olho_media": 3.42,
+        "frac_olho_mudou_pct": 9.0,
+        "vezes_hold": 0,
+        "lum_olho_antes_media": 86.88,
+        "lum_olho_depois_media": 86.7,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 86.3,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.82,
+        "desloc_iris_y_medio_px": 0.49,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          55,
+          55
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 129.98,
+        "dist_centro_p90_px": 169.31,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 277,
+        "contagem_restante_s": 290.8,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 326,
+        "vezes_claro_auto": 430,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 5,
+        "luz_media": 0.422,
+        "cor_olho_media_bgr": [
+          61.1,
+          71.7,
+          126.0
+        ]
+      },
+      "tempo_teste_s": 9.6
+    },
+    {
+      "video": "v05_oculos_tela.mp4",
+      "fps": 25.0,
+      "quadros_total": 500,
+      "resolucao_original": "960x540",
+      "amostrados": 300,
+      "com_rosto": 299,
+      "deteccao_pct": 96.0,
+      "com_rosto_hold_pct": 99.7,
+      "ms_rosto_media": 7.33,
+      "ms_rosto_p90": 13.32,
+      "abertura_olho_media": 0.56,
+      "quadros_olho_fechado_pct": 0.0,
+      "olhar_vertical_graus_media": 0.46,
+      "olhar_horizontal_graus_media": -5.84,
+      "cabeca_graus_media": 6.81,
+      "cabeca_graus_max": 15.8,
+      "rolagem_graus_media": 10.69,
+      "rolagem_graus_max": 20.3,
+      "rolagem_alta_pct": 1.3,
+      "rosto_pequeno_pct": 100.0,
+      "iris_terco_baixo_pct": 0.0,
+      "warp": {
+        "ms_corr_media": 4.15,
+        "ms_corr_p90": 8.89,
+        "ms_total_media": 11.5,
+        "corrigindo_pct": 90.6,
+        "forca_media": 0.61,
+        "forca_max": 0.7,
+        "diff_olho_media": 2.27,
+        "frac_olho_mudou_pct": 3.0,
+        "vezes_hold": 11,
+        "lum_olho_antes_media": 65.9,
+        "lum_olho_depois_media": 66.8,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 56,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 3.06,
+        "desloc_iris_y_medio_px": 2.25,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 75.81,
+        "dist_centro_p90_px": 85.59,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 299,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.671,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometric": {
+        "ms_corr_media": 1.86,
+        "ms_corr_p90": 2.58,
+        "ms_total_media": 9.2,
+        "corrigindo_pct": 90.6,
+        "forca_media": 0.61,
+        "forca_max": 0.7,
+        "diff_olho_media": 1.97,
+        "frac_olho_mudou_pct": 4.0,
+        "vezes_hold": 11,
+        "lum_olho_antes_media": 65.9,
+        "lum_olho_depois_media": 66.76,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 56,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 3.06,
+        "desloc_iris_y_medio_px": 2.25,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 75.81,
+        "dist_centro_p90_px": 85.59,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 299,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.671,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay": {
+        "ms_corr_media": 3.05,
+        "ms_corr_p90": 3.66,
+        "ms_total_media": 10.4,
+        "corrigindo_pct": 67.2,
+        "forca_media": 0.45,
+        "forca_max": 0.7,
+        "diff_olho_media": 2.4,
+        "frac_olho_mudou_pct": 5.0,
+        "vezes_hold": 11,
+        "lum_olho_antes_media": 65.9,
+        "lum_olho_depois_media": 66.56,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.9,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 1.72,
+        "desloc_iris_y_medio_px": 0.88,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 1.2,
+        "fade_passos": [
+          27,
+          27
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.4,
+        "fade_entradas_n": 2,
+        "fade_entradas_imediatas_n": 1,
+        "dist_centro_media_px": 75.81,
+        "dist_centro_p90_px": 85.59,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 299,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 206,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.671,
+        "cor_olho_media_bgr": [
+          66.8,
+          62.1,
+          75.2
+        ]
+      },
+      "overlay_claro": {
+        "ms_corr_media": 2.47,
+        "ms_corr_p90": 3.41,
+        "ms_total_media": 9.8,
+        "corrigindo_pct": 67.2,
+        "forca_media": 0.45,
+        "forca_max": 0.7,
+        "diff_olho_media": 2.29,
+        "frac_olho_mudou_pct": 4.0,
+        "vezes_hold": 11,
+        "lum_olho_antes_media": 65.9,
+        "lum_olho_depois_media": 66.83,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.9,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 1.72,
+        "desloc_iris_y_medio_px": 0.88,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 1.2,
+        "fade_passos": [
+          27,
+          27
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.4,
+        "fade_entradas_n": 2,
+        "fade_entradas_imediatas_n": 1,
+        "dist_centro_media_px": 75.81,
+        "dist_centro_p90_px": 85.59,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 299,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 206,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.671,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay_cor": {
+        "ms_corr_media": 2.68,
+        "ms_corr_p90": 3.38,
+        "ms_total_media": 10.0,
+        "corrigindo_pct": 67.2,
+        "forca_media": 0.45,
+        "forca_max": 0.7,
+        "diff_olho_media": 2.4,
+        "frac_olho_mudou_pct": 5.0,
+        "vezes_hold": 11,
+        "lum_olho_antes_media": 65.9,
+        "lum_olho_depois_media": 66.53,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.9,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": false,
+        "desloc_iris_x_medio_px": 1.72,
+        "desloc_iris_y_medio_px": 0.88,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          27,
+          27
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 75.81,
+        "dist_centro_p90_px": 85.59,
+        "fora_centro_pct": 100.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 299,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 206,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.671,
+        "cor_olho_media_bgr": [
+          67.0,
+          62.1,
+          75.0
+        ]
+      },
+      "tempo_teste_s": 8.5
+    },
+    {
+      "video": "v06_oculos_luz_fraca.mp4",
+      "fps": 25.0,
+      "quadros_total": 495,
+      "resolucao_original": "960x540",
+      "amostrados": 300,
+      "com_rosto": 300,
+      "deteccao_pct": 99.3,
+      "com_rosto_hold_pct": 100.0,
+      "ms_rosto_media": 7.29,
+      "ms_rosto_p90": 13.97,
+      "abertura_olho_media": 0.52,
+      "quadros_olho_fechado_pct": 0.0,
+      "olhar_vertical_graus_media": 3.54,
+      "olhar_horizontal_graus_media": 37.44,
+      "cabeca_graus_media": 28.2,
+      "cabeca_graus_max": 51.5,
+      "rolagem_graus_media": 5.98,
+      "rolagem_graus_max": 11.3,
+      "rolagem_alta_pct": 0.0,
+      "rosto_pequeno_pct": 0.0,
+      "iris_terco_baixo_pct": 0.0,
+      "warp": {
+        "ms_corr_media": 7.38,
+        "ms_corr_p90": 9.43,
+        "ms_total_media": 14.7,
+        "corrigindo_pct": 86.7,
+        "forca_media": 0.59,
+        "forca_max": 0.7,
+        "diff_olho_media": 4.63,
+        "frac_olho_mudou_pct": 9.0,
+        "vezes_hold": 2,
+        "lum_olho_antes_media": 59.68,
+        "lum_olho_depois_media": 61.42,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 80,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.94,
+        "desloc_iris_y_medio_px": 0.79,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 21.06,
+        "dist_centro_p90_px": 36.16,
+        "fora_centro_pct": 0.0,
+        "vezes_fora_centro": 0,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 300,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 52,
+        "vezes_claro_auto": 80,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.204,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometric": {
+        "ms_corr_media": 4.73,
+        "ms_corr_p90": 6.58,
+        "ms_total_media": 12.0,
+        "corrigindo_pct": 86.7,
+        "forca_media": 0.59,
+        "forca_max": 0.7,
+        "diff_olho_media": 6.2,
+        "frac_olho_mudou_pct": 18.0,
+        "vezes_hold": 2,
+        "lum_olho_antes_media": 59.68,
+        "lum_olho_depois_media": 61.12,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 80,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.94,
+        "desloc_iris_y_medio_px": 0.79,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 21.06,
+        "dist_centro_p90_px": 36.16,
+        "fora_centro_pct": 0.0,
+        "vezes_fora_centro": 0,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 300,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 52,
+        "vezes_claro_auto": 80,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.204,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay": {
+        "ms_corr_media": 7.16,
+        "ms_corr_p90": 11.37,
+        "ms_total_media": 14.4,
+        "corrigindo_pct": 54.0,
+        "forca_media": 0.36,
+        "forca_max": 0.7,
+        "diff_olho_media": 3.26,
+        "frac_olho_mudou_pct": 8.0,
+        "vezes_hold": 2,
+        "lum_olho_antes_media": 59.68,
+        "lum_olho_depois_media": 61.29,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.6,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 1.2,
+        "fade_passos": [
+          27,
+          27
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.4,
+        "fade_entradas_n": 2,
+        "fade_entradas_imediatas_n": 1,
+        "dist_centro_media_px": 21.06,
+        "dist_centro_p90_px": 36.16,
+        "fora_centro_pct": 0.0,
+        "vezes_fora_centro": 0,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 300,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 312,
+        "vezes_claro_auto": 312,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.204,
+        "cor_olho_media_bgr": [
+          55.1,
+          61.3,
+          63.6
+        ]
+      },
+      "overlay_claro": {
+        "ms_corr_media": 7.36,
+        "ms_corr_p90": 12.0,
+        "ms_total_media": 14.7,
+        "corrigindo_pct": 54.0,
+        "forca_media": 0.36,
+        "forca_max": 0.7,
+        "diff_olho_media": 3.26,
+        "frac_olho_mudou_pct": 8.0,
+        "vezes_hold": 2,
+        "lum_olho_antes_media": 59.68,
+        "lum_olho_depois_media": 61.29,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.6,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 1.2,
+        "fade_passos": [
+          27,
+          27
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.4,
+        "fade_entradas_n": 2,
+        "fade_entradas_imediatas_n": 1,
+        "dist_centro_media_px": 21.06,
+        "dist_centro_p90_px": 36.16,
+        "fora_centro_pct": 0.0,
+        "vezes_fora_centro": 0,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 300,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 312,
+        "vezes_claro_auto": 312,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.204,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay_cor": {
+        "ms_corr_media": 6.88,
+        "ms_corr_p90": 11.31,
+        "ms_total_media": 14.2,
+        "corrigindo_pct": 54.0,
+        "forca_media": 0.36,
+        "forca_max": 0.7,
+        "diff_olho_media": 3.33,
+        "frac_olho_mudou_pct": 8.0,
+        "vezes_hold": 2,
+        "lum_olho_antes_media": 59.68,
+        "lum_olho_depois_media": 60.9,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.6,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          0
+        ],
+        "cabeca_reta_final": true,
+        "fade_max": 0.0,
+        "fade_passos": [
+          27,
+          27
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 21.06,
+        "dist_centro_p90_px": 36.16,
+        "fora_centro_pct": 0.0,
+        "vezes_fora_centro": 0,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 300,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 312,
+        "vezes_claro_auto": 312,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.204,
+        "cor_olho_media_bgr": [
+          57.3,
+          61.3,
+          61.4
+        ]
+      },
+      "tempo_teste_s": 14.2
+    },
+    {
+      "video": "v07_lado_oculos.mp4",
+      "fps": 25.0,
+      "quadros_total": 500,
+      "resolucao_original": "540x960",
+      "amostrados": 300,
+      "com_rosto": 299,
+      "deteccao_pct": 65.7,
+      "com_rosto_hold_pct": 99.7,
+      "ms_rosto_media": 5.66,
+      "ms_rosto_p90": 14.49,
+      "abertura_olho_media": 0.39,
+      "quadros_olho_fechado_pct": 0.0,
+      "olhar_vertical_graus_media": 42.64,
+      "olhar_horizontal_graus_media": 63.41,
+      "cabeca_graus_media": 52.61,
+      "cabeca_graus_max": 133.6,
+      "rolagem_graus_media": 36.9,
+      "rolagem_graus_max": 102.0,
+      "rolagem_alta_pct": 93.3,
+      "rosto_pequeno_pct": 1.0,
+      "iris_terco_baixo_pct": 0.0,
+      "warp": {
+        "ms_corr_media": 6.74,
+        "ms_corr_p90": 11.26,
+        "ms_total_media": 12.4,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 2.82,
+        "frac_olho_mudou_pct": 7.0,
+        "vezes_hold": 102,
+        "lum_olho_antes_media": 72.29,
+        "lum_olho_depois_media": 71.92,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 576,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 9.03,
+        "desloc_iris_y_medio_px": 2.0,
+        "trocas_olho": [
+          0,
+          2
+        ],
+        "cabeca_reta_final": false,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 102.56,
+        "dist_centro_p90_px": 147.01,
+        "fora_centro_pct": 99.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 299,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 8,
+        "vezes_claro_auto": 320,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.299,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometric": {
+        "ms_corr_media": 6.46,
+        "ms_corr_p90": 10.81,
+        "ms_total_media": 12.1,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 2.82,
+        "frac_olho_mudou_pct": 7.0,
+        "vezes_hold": 102,
+        "lum_olho_antes_media": 72.29,
+        "lum_olho_depois_media": 71.92,
+        "trocas_contato": 0,
+        "tempo_em_contato_pct": 0.0,
+        "vezes_plano_b": 576,
+        "pupila_escala_min": 1.0,
+        "pupila_escala_max": 1.0,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 9.03,
+        "desloc_iris_y_medio_px": 2.0,
+        "trocas_olho": [
+          0,
+          2
+        ],
+        "cabeca_reta_final": false,
+        "fade_max": 0.0,
+        "fade_passos": [
+          0,
+          0
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 102.56,
+        "dist_centro_p90_px": 147.01,
+        "fora_centro_pct": 99.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 299,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 8,
+        "vezes_claro_auto": 320,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.299,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay": {
+        "ms_corr_media": 2.1,
+        "ms_corr_p90": 2.61,
+        "ms_total_media": 7.8,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 0.15,
+        "frac_olho_mudou_pct": 0.0,
+        "vezes_hold": 102,
+        "lum_olho_antes_media": 72.29,
+        "lum_olho_depois_media": 72.44,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.9,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          2
+        ],
+        "cabeca_reta_final": false,
+        "fade_max": 0.0,
+        "fade_passos": [
+          1,
+          2
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 102.56,
+        "dist_centro_p90_px": 147.01,
+        "fora_centro_pct": 99.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 299,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.299,
+        "cor_olho_media_bgr": [
+          65.4,
+          71.7,
+          76.6
+        ]
+      },
+      "overlay_claro": {
+        "ms_corr_media": 2.01,
+        "ms_corr_p90": 2.51,
+        "ms_total_media": 7.7,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 0.15,
+        "frac_olho_mudou_pct": 0.0,
+        "vezes_hold": 102,
+        "lum_olho_antes_media": 72.29,
+        "lum_olho_depois_media": 72.44,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.9,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          2
+        ],
+        "cabeca_reta_final": false,
+        "fade_max": 0.0,
+        "fade_passos": [
+          1,
+          2
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 102.56,
+        "dist_centro_p90_px": 147.01,
+        "fora_centro_pct": 99.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 299,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.299,
+        "cor_olho_media_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "overlay_cor": {
+        "ms_corr_media": 1.98,
+        "ms_corr_p90": 2.45,
+        "ms_total_media": 7.6,
+        "corrigindo_pct": 0.0,
+        "forca_media": 0.0,
+        "forca_max": 0.0,
+        "diff_olho_media": 0.15,
+        "frac_olho_mudou_pct": 0.0,
+        "vezes_hold": 102,
+        "lum_olho_antes_media": 72.29,
+        "lum_olho_depois_media": 72.44,
+        "trocas_contato": 1,
+        "tempo_em_contato_pct": 66.9,
+        "vezes_plano_b": 0,
+        "pupila_escala_min": 0.55,
+        "pupila_escala_max": 1.2,
+        "aviso_luz_baixa": true,
+        "desloc_iris_x_medio_px": 0.0,
+        "desloc_iris_y_medio_px": 0.0,
+        "trocas_olho": [
+          0,
+          2
+        ],
+        "cabeca_reta_final": false,
+        "fade_max": 0.0,
+        "fade_passos": [
+          1,
+          2
+        ],
+        "fade_imediato_n": [
+          0,
+          0
+        ],
+        "fade_entrada_s": 0.0,
+        "fade_entradas_n": 0,
+        "fade_entradas_imediatas_n": 0,
+        "dist_centro_media_px": 102.56,
+        "dist_centro_p90_px": 147.01,
+        "fora_centro_pct": 99.0,
+        "vezes_fora_centro": 1,
+        "vezes_expandir": [
+          0,
+          0
+        ],
+        "vezes_contorno": 299,
+        "contagem_restante_s": 288.0,
+        "contagem_cortou": false,
+        "tempo_corte_s": null,
+        "aviso_baixa_resolucao": false,
+        "vezes_cabeca_reta": 0,
+        "vezes_claro_auto": 0,
+        "vezes_overlay_perfil": 0,
+        "luz_avaliacoes_n": 6,
+        "luz_media": 0.299,
+        "cor_olho_media_bgr": [
+          65.4,
+          71.7,
+          76.6
+        ]
+      },
+      "tempo_teste_s": 9.1
+    }
+  ],
+  "gravacao": {
+    "video": "v04_telefone_tela.mp4",
+    "gravacao": {
+      "ffmpeg": {
+        "metodo": "ffmpeg",
+        "quadros_gravados": 120,
+        "quadros_escritos": 120,
+        "quadros_descartados": 0,
+        "ms_gravar_media": 0.1,
+        "ms_gravar_p90": 0.1,
+        "ms_gravar_max": 1.21,
+        "arquivo_final": "/tmp/grav_ffmpeg_dx7eybfj/2026-12-05-08-33-27-FU6W9.mp4",
+        "tamanho_final_B": 1842730,
+        "intermediarios_ficam": false,
+        "nome_no_padrao": true,
+        "streams": [
+          [
+            "video",
+            "h264"
+          ],
+          [
+            "audio",
+            "aac"
+          ]
+        ],
+        "largura_altura": [
+          [
+            640,
+            480
+          ]
+        ],
+        "duracao_s": 4.0
+      },
+      "opencv": {
+        "metodo": "opencv",
+        "quadros_gravados": 120,
+        "quadros_escritos": 120,
+        "quadros_descartados": 0,
+        "ms_gravar_media": 0.07,
+        "ms_gravar_p90": 0.08,
+        "ms_gravar_max": 0.21,
+        "arquivo_final": "/tmp/grav_opencv_lwtqvdbd/2026-12-05-08-33-29-4PEKP.mp4",
+        "tamanho_final_B": 1026616,
+        "intermediarios_ficam": false,
+        "nome_no_padrao": true,
+        "streams": [
+          [
+            "video",
+            "mpeg4"
+          ]
+        ],
+        "largura_altura": [
+          [
+            640,
+            480
+          ]
+        ],
+        "duracao_s": 4.0
+      },
+      "ffmpeg_1920": {
+        "metodo": "ffmpeg_1920",
+        "quadros_gravados": 120,
+        "quadros_escritos": 120,
+        "quadros_descartados": 0,
+        "ms_gravar_media": 4.12,
+        "ms_gravar_p90": 5.18,
+        "ms_gravar_max": 53.86,
+        "arquivo_final": "/tmp/grav_ffmpeg_1920_5cwsmdve/2026-12-05-08-33-34-2R1UX.mp4",
+        "tamanho_final_B": 4867803,
+        "intermediarios_ficam": false,
+        "nome_no_padrao": true,
+        "streams": [
+          [
+            "video",
+            "h264"
+          ],
+          [
+            "audio",
+            "aac"
+          ]
+        ],
+        "largura_altura": [
+          [
+            1920,
+            990
+          ]
+        ],
+        "duracao_s": 4.0
+      }
+    }
+  },
+  "comparacao_v09": {
+    "v01_videoconferencia.mp4": {
+      "warp": {
+        "corrigindo_v09": 0.0,
+        "corrigindo_v10": 0.0,
+        "ms_total_v09": 10.3,
+        "ms_total_v10": 9.9,
+        "diff_olho_v09": 0.0,
+        "diff_olho_v10": 0.0
+      },
+      "geometric": {
+        "corrigindo_v09": 0.0,
+        "corrigindo_v10": 0.0,
+        "ms_total_v09": 10.3,
+        "ms_total_v10": 9.9,
+        "diff_olho_v09": 0.0,
+        "diff_olho_v10": 0.0
+      },
+      "overlay": {
+        "corrigindo_v09": 0.0,
+        "corrigindo_v10": 0.0,
+        "ms_total_v09": 10.3,
+        "ms_total_v10": 9.9,
+        "diff_olho_v09": 0.0,
+        "diff_olho_v10": 0.0
+      }
+    },
+    "v02_olhando_tela.mp4": {
+      "warp": {
+        "corrigindo_v09": 100.0,
+        "corrigindo_v10": 100.0,
+        "ms_total_v09": 11.6,
+        "ms_total_v10": 12.6,
+        "diff_olho_v09": 3.71,
+        "diff_olho_v10": 3.71
+      },
+      "geometric": {
+        "corrigindo_v09": 100.0,
+        "corrigindo_v10": 100.0,
+        "ms_total_v09": 9.2,
+        "ms_total_v10": 10.5,
+        "diff_olho_v09": 1.95,
+        "diff_olho_v10": 1.95
+      },
+      "overlay": {
+        "corrigindo_v09": 67.3,
+        "corrigindo_v10": 67.3,
+        "ms_total_v09": 10.1,
+        "ms_total_v10": 11.9,
+        "diff_olho_v09": 1.5,
+        "diff_olho_v10": 1.99
+      }
+    },
+    "v03_fone_tela.mp4": {
+      "warp": {
+        "corrigindo_v09": 0.0,
+        "corrigindo_v10": 0.0,
+        "ms_total_v09": 10.1,
+        "ms_total_v10": 10.7,
+        "diff_olho_v09": 3.38,
+        "diff_olho_v10": 3.61
+      },
+      "geometric": {
+        "corrigindo_v09": 0.0,
+        "corrigindo_v10": 0.0,
+        "ms_total_v09": 9.8,
+        "ms_total_v10": 10.5,
+        "diff_olho_v09": 3.38,
+        "diff_olho_v10": 3.61
+      },
+      "overlay": {
+        "corrigindo_v09": 0.0,
+        "corrigindo_v10": 0.0,
+        "ms_total_v09": 9.0,
+        "ms_total_v10": 9.4,
+        "diff_olho_v09": 2.9,
+        "diff_olho_v10": 2.9
+      }
+    },
+    "v04_telefone_tela.mp4": {
+      "warp": {
+        "corrigindo_v09": 95.3,
+        "corrigindo_v10": 95.3,
+        "ms_total_v09": 11.9,
+        "ms_total_v10": 12.5,
+        "diff_olho_v09": 2.76,
+        "diff_olho_v10": 2.8
+      },
+      "geometric": {
+        "corrigindo_v09": 95.3,
+        "corrigindo_v10": 95.3,
+        "ms_total_v09": 9.8,
+        "ms_total_v10": 10.0,
+        "diff_olho_v09": 1.54,
+        "diff_olho_v10": 1.58
+      },
+      "overlay": {
+        "corrigindo_v09": 82.3,
+        "corrigindo_v10": 82.3,
+        "ms_total_v09": 10.5,
+        "ms_total_v10": 12.0,
+        "diff_olho_v09": 1.16,
+        "diff_olho_v10": 2.15
+      }
+    },
+    "v05_oculos_tela.mp4": {
+      "warp": {
+        "corrigindo_v09": 90.6,
+        "corrigindo_v10": 90.6,
+        "ms_total_v09": 10.5,
+        "ms_total_v10": 11.5,
+        "diff_olho_v09": 2.29,
+        "diff_olho_v10": 2.27
+      },
+      "geometric": {
+        "corrigindo_v09": 90.6,
+        "corrigindo_v10": 90.6,
+        "ms_total_v09": 8.5,
+        "ms_total_v10": 9.2,
+        "diff_olho_v09": 1.98,
+        "diff_olho_v10": 1.97
+      },
+      "overlay": {
+        "corrigindo_v09": 67.2,
+        "corrigindo_v10": 67.2,
+        "ms_total_v09": 8.9,
+        "ms_total_v10": 10.4,
+        "diff_olho_v09": 2.22,
+        "diff_olho_v10": 2.4
+      }
+    },
+    "v06_oculos_luz_fraca.mp4": {
+      "warp": {
+        "corrigindo_v09": 86.7,
+        "corrigindo_v10": 86.7,
+        "ms_total_v09": 13.8,
+        "ms_total_v10": 14.7,
+        "diff_olho_v09": 4.56,
+        "diff_olho_v10": 4.63
+      },
+      "geometric": {
+        "corrigindo_v09": 86.7,
+        "corrigindo_v10": 86.7,
+        "ms_total_v09": 11.4,
+        "ms_total_v10": 12.0,
+        "diff_olho_v09": 6.13,
+        "diff_olho_v10": 6.2
+      },
+      "overlay": {
+        "corrigindo_v09": 54.0,
+        "corrigindo_v10": 54.0,
+        "ms_total_v09": 12.5,
+        "ms_total_v10": 14.4,
+        "diff_olho_v09": 2.55,
+        "diff_olho_v10": 3.26
+      }
+    },
+    "v07_lado_oculos.mp4": {
+      "warp": {
+        "corrigindo_v09": 0.0,
+        "corrigindo_v10": 0.0,
+        "ms_total_v09": 11.7,
+        "ms_total_v10": 12.4,
+        "diff_olho_v09": 2.04,
+        "diff_olho_v10": 2.82
+      },
+      "geometric": {
+        "corrigindo_v09": 0.0,
+        "corrigindo_v10": 0.0,
+        "ms_total_v09": 11.1,
+        "ms_total_v10": 12.1,
+        "diff_olho_v09": 2.04,
+        "diff_olho_v10": 2.82
+      },
+      "overlay": {
+        "corrigindo_v09": 0.0,
+        "corrigindo_v10": 0.0,
+        "ms_total_v09": 8.1,
+        "ms_total_v10": 7.8,
+        "diff_olho_v09": 0.15,
+        "diff_olho_v10": 0.15
+      }
+    }
+  },
+  "ambiente": {
+    "interpretador": "/home/hatch/workspace/repos/Nvidia_Broadcast_XingLing/projeto-contato-visual/.venv/bin/python",
+    "python": "3.12.3",
+    "mediapipe": "0.10.32",
+    "opencv": "5.1.0",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.5.5",
+    "pyvirtualcam": "0.15.0"
+  }
+}

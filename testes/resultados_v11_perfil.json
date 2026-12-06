@@ -1,0 +1,289 @@
+{
+  "bundle_vs_avulso": {
+    "bundle_entradas": [
+      {
+        "nome": "face_detector.tflite",
+        "bytes": 229746,
+        "md5": "a3dd6ec31725290770b97cec0cbf94c9"
+      },
+      {
+        "nome": "face_landmarks_detector.tflite",
+        "bytes": 2553590,
+        "md5": "c4c63377f2435c3ba6353f2f55d8793a"
+      },
+      {
+        "nome": "geometry_pipeline_metadata_landmarks.binarypb",
+        "bytes": 19376,
+        "md5": "42d2c39c5a6211c77b0e6d05801117a1"
+      },
+      {
+        "nome": "face_blendshapes.tflite",
+        "bytes": 955312,
+        "md5": "155856bc24fe241cede3605ff2a81854"
+      }
+    ],
+    "curto_avulso_md5": "a3dd6ec31725290770b97cec0cbf94c9",
+    "curto_avulso_bytes": 229746,
+    "igual_ao_bundle": "face_detector.tflite"
+  },
+  "espelho": [
+    {
+      "video": "v01_videoconferencia.mp4",
+      "deteccao_espelho_pct": 0.0
+    },
+    {
+      "video": "v03_fone_tela.mp4",
+      "deteccao_espelho_pct": 20.5
+    },
+    {
+      "video": "v07_lado_oculos.mp4",
+      "deteccao_espelho_pct": 24.0
+    },
+    {
+      "video": "v02_olhando_tela.mp4",
+      "deteccao_espelho_pct": 100.0
+    }
+  ],
+  "rotacao": [
+    {
+      "video": "v01_videoconferencia.mp4",
+      "angulo": -30,
+      "deteccao_pct": 7.0
+    },
+    {
+      "video": "v01_videoconferencia.mp4",
+      "angulo": -20,
+      "deteccao_pct": 6.5
+    },
+    {
+      "video": "v01_videoconferencia.mp4",
+      "angulo": 20,
+      "deteccao_pct": 0.0
+    },
+    {
+      "video": "v01_videoconferencia.mp4",
+      "angulo": 30,
+      "deteccao_pct": 0.0
+    },
+    {
+      "video": "v03_fone_tela.mp4",
+      "angulo": -30,
+      "deteccao_pct": 9.0
+    },
+    {
+      "video": "v03_fone_tela.mp4",
+      "angulo": -20,
+      "deteccao_pct": 4.5
+    },
+    {
+      "video": "v03_fone_tela.mp4",
+      "angulo": 20,
+      "deteccao_pct": 0.0
+    },
+    {
+      "video": "v03_fone_tela.mp4",
+      "angulo": 30,
+      "deteccao_pct": 0.5
+    },
+    {
+      "video": "v07_lado_oculos.mp4",
+      "angulo": -30,
+      "deteccao_pct": 1.0
+    },
+    {
+      "video": "v07_lado_oculos.mp4",
+      "angulo": -20,
+      "deteccao_pct": 8.0
+    },
+    {
+      "video": "v07_lado_oculos.mp4",
+      "angulo": 20,
+      "deteccao_pct": 17.0
+    },
+    {
+      "video": "v07_lado_oculos.mp4",
+      "angulo": 30,
+      "deteccao_pct": 8.5
+    },
+    {
+      "video": "v02_olhando_tela.mp4",
+      "angulo": -30,
+      "deteccao_pct": 99.5
+    },
+    {
+      "video": "v02_olhando_tela.mp4",
+      "angulo": -20,
+      "deteccao_pct": 99.5
+    },
+    {
+      "video": "v02_olhando_tela.mp4",
+      "angulo": 20,
+      "deteccao_pct": 99.5
+    },
+    {
+      "video": "v02_olhando_tela.mp4",
+      "angulo": 30,
+      "deteccao_pct": 99.5
+    }
+  ],
+  "haar": [
+    {
+      "video": "v01_videoconferencia.mp4",
+      "detector": "haar",
+      "caixa_pct": 0.0,
+      "ms_caixa_media": 531.16,
+      "erro": null,
+      "recorte_1.2_pct": 0.0,
+      "recorte_1.2_ms_media": 0.0,
+      "recorte_1.5_pct": 0.0,
+      "recorte_1.5_ms_media": 0.0,
+      "recorte_2.0_pct": 0.0,
+      "recorte_2.0_ms_media": 0.0
+    },
+    {
+      "video": "v03_fone_tela.mp4",
+      "detector": "haar",
+      "caixa_pct": 61.0,
+      "ms_caixa_media": 410.93,
+      "erro": null,
+      "recorte_1.2_pct": 11.0,
+      "recorte_1.2_ms_media": 15.65,
+      "recorte_1.5_pct": 2.5,
+      "recorte_1.5_ms_media": 14.81,
+      "recorte_2.0_pct": 28.0,
+      "recorte_2.0_ms_media": 16.56
+    },
+    {
+      "video": "v07_lado_oculos.mp4",
+      "detector": "haar",
+      "caixa_pct": 10.5,
+      "ms_caixa_media": 308.41,
+      "erro": null,
+      "recorte_1.2_pct": 0.0,
+      "recorte_1.2_ms_media": 3.09,
+      "recorte_1.5_pct": 0.0,
+      "recorte_1.5_ms_media": 2.42,
+      "recorte_2.0_pct": 0.0,
+      "recorte_2.0_ms_media": 3.27
+    },
+    {
+      "video": "v02_olhando_tela.mp4",
+      "detector": "haar",
+      "caixa_pct": 7.0,
+      "ms_caixa_media": 365.86,
+      "erro": null,
+      "recorte_1.2_pct": 2.0,
+      "recorte_1.2_ms_media": 6.55,
+      "recorte_1.5_pct": 2.0,
+      "recorte_1.5_ms_media": 5.16,
+      "recorte_2.0_pct": 0.0,
+      "recorte_2.0_ms_media": 9.28
+    }
+  ],
+  "blazeface": [
+    {
+      "video": "v01_videoconferencia.mp4",
+      "detector": "blazeface_curto",
+      "caixa_pct": 89.5,
+      "ms_caixa_media": 3.2,
+      "erro": null,
+      "recorte_1.2_pct": 0.0,
+      "recorte_1.2_ms_media": 8.5,
+      "recorte_1.5_pct": 0.0,
+      "recorte_1.5_ms_media": 11.55,
+      "recorte_2.0_pct": 0.5,
+      "recorte_2.0_ms_media": 12.06
+    },
+    {
+      "video": "v01_videoconferencia.mp4",
+      "detector": "blazeface_longo",
+      "caixa_pct": 0.0,
+      "ms_caixa_media": 0.0,
+      "erro": "CalculatorGraph::Run() failed: \nCalculator::Process() for node \"mediapipe_tasks_vision_face_detector_facedetectorgraph__TensorsToDetectionsCalculator\" failed: ; RET_CHECK failure (mediapipe/calculators/tensor/tensors_to_detections_calculator.cc:365) (raw_box_tensor->shape().dims[1])==(num_boxes_)",
+      "recorte_1.2_pct": 0.0,
+      "recorte_1.2_ms_media": 0.0,
+      "recorte_1.5_pct": 0.0,
+      "recorte_1.5_ms_media": 0.0,
+      "recorte_2.0_pct": 0.0,
+      "recorte_2.0_ms_media": 0.0
+    },
+    {
+      "video": "v03_fone_tela.mp4",
+      "detector": "blazeface_curto",
+      "caixa_pct": 100.0,
+      "ms_caixa_media": 3.0,
+      "erro": null,
+      "recorte_1.2_pct": 22.0,
+      "recorte_1.2_ms_media": 12.14,
+      "recorte_1.5_pct": 21.5,
+      "recorte_1.5_ms_media": 11.68,
+      "recorte_2.0_pct": 4.0,
+      "recorte_2.0_ms_media": 11.04
+    },
+    {
+      "video": "v03_fone_tela.mp4",
+      "detector": "blazeface_longo",
+      "caixa_pct": 0.0,
+      "ms_caixa_media": 0.0,
+      "erro": "Graph has errors: \nCalculator::Process() for node \"mediapipe_tasks_vision_face_detector_facedetectorgraph__TensorsToDetectionsCalculator\" failed: ; RET_CHECK failure (mediapipe/calculators/tensor/tensors_to_detections_calculator.cc:365) (raw_box_tensor->shape().dims[1])==(num_boxes_)",
+      "recorte_1.2_pct": 0.0,
+      "recorte_1.2_ms_media": 0.0,
+      "recorte_1.5_pct": 0.0,
+      "recorte_1.5_ms_media": 0.0,
+      "recorte_2.0_pct": 0.0,
+      "recorte_2.0_ms_media": 0.0
+    },
+    {
+      "video": "v07_lado_oculos.mp4",
+      "detector": "blazeface_curto",
+      "caixa_pct": 81.0,
+      "ms_caixa_media": 2.73,
+      "erro": null,
+      "recorte_1.2_pct": 2.5,
+      "recorte_1.2_ms_media": 3.67,
+      "recorte_1.5_pct": 6.0,
+      "recorte_1.5_ms_media": 4.04,
+      "recorte_2.0_pct": 12.0,
+      "recorte_2.0_ms_media": 6.84
+    },
+    {
+      "video": "v07_lado_oculos.mp4",
+      "detector": "blazeface_longo",
+      "caixa_pct": 0.0,
+      "ms_caixa_media": 0.0,
+      "erro": "Graph has errors: \nCalculator::Process() for node \"mediapipe_tasks_vision_face_detector_facedetectorgraph__TensorsToDetectionsCalculator\" failed: ; RET_CHECK failure (mediapipe/calculators/tensor/tensors_to_detections_calculator.cc:365) (raw_box_tensor->shape().dims[1])==(num_boxes_)",
+      "recorte_1.2_pct": 0.0,
+      "recorte_1.2_ms_media": 0.0,
+      "recorte_1.5_pct": 0.0,
+      "recorte_1.5_ms_media": 0.0,
+      "recorte_2.0_pct": 0.0,
+      "recorte_2.0_ms_media": 0.0
+    },
+    {
+      "video": "v02_olhando_tela.mp4",
+      "detector": "blazeface_curto",
+      "caixa_pct": 100.0,
+      "ms_caixa_media": 2.97,
+      "erro": null,
+      "recorte_1.2_pct": 100.0,
+      "recorte_1.2_ms_media": 13.58,
+      "recorte_1.5_pct": 100.0,
+      "recorte_1.5_ms_media": 11.82,
+      "recorte_2.0_pct": 24.5,
+      "recorte_2.0_ms_media": 10.42
+    },
+    {
+      "video": "v02_olhando_tela.mp4",
+      "detector": "blazeface_longo",
+      "caixa_pct": 0.0,
+      "ms_caixa_media": 0.0,
+      "erro": "Graph has errors: \nCalculator::Process() for node \"mediapipe_tasks_vision_face_detector_facedetectorgraph__TensorsToDetectionsCalculator\" failed: ; RET_CHECK failure (mediapipe/calculators/tensor/tensors_to_detections_calculator.cc:365) (raw_box_tensor->shape().dims[1])==(num_boxes_)",
+      "recorte_1.2_pct": 0.0,
+      "recorte_1.2_ms_media": 0.0,
+      "recorte_1.5_pct": 0.0,
+      "recorte_1.5_ms_media": 0.0,
+      "recorte_2.0_pct": 0.0,
+      "recorte_2.0_ms_media": 0.0
+    }
+  ]
+}

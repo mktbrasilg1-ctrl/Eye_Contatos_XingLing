@@ -1,0 +1,170 @@
+{
+  "versao": "1.2",
+  "testes": [
+    {
+      "teste": "backend padrao auto",
+      "passou": true,
+      "detalhe": "='auto'"
+    },
+    {
+      "teste": "nome da camera virtual padrao None",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "olhar_fator padrao 1.5 (E-V11-1, adotado)",
+      "passou": true,
+      "detalhe": "=1.5"
+    },
+    {
+      "teste": "desloc_teto padrao 0.35",
+      "passou": true,
+      "detalhe": "=0.35"
+    },
+    {
+      "teste": "versao 1.2",
+      "passou": true,
+      "detalhe": "=1.2"
+    },
+    {
+      "teste": "backend 'inexistente' devolve None (sem travar)",
+      "passou": true,
+      "detalhe": "-> None"
+    },
+    {
+      "teste": "backend 'unitycapture' devolve None (sem travar)",
+      "passou": true,
+      "detalhe": "-> None"
+    },
+    {
+      "teste": "backend 'obs' devolve None (sem travar)",
+      "passou": true,
+      "detalhe": "-> None"
+    },
+    {
+      "teste": "backend 'auto' devolve None (sem travar)",
+      "passou": true,
+      "detalhe": "-> None"
+    },
+    {
+      "teste": "fator 1.0: desloc ~5 px",
+      "passou": true,
+      "detalhe": "desloc=5.01"
+    },
+    {
+      "teste": "fator 2.0: desloc ~10 px (2x)",
+      "passou": true,
+      "detalhe": "desloc=10.03"
+    },
+    {
+      "teste": "fator 2.0 e o dobro do 1.0",
+      "passou": true,
+      "detalhe": "razao=2.00"
+    },
+    {
+      "teste": "teto 0.35: desloc travado em 10,5 px",
+      "passou": true,
+      "detalhe": "desloc=10.50"
+    },
+    {
+      "teste": "teto 0.70: desloc ~15 px (sem travar)",
+      "passou": true,
+      "detalhe": "desloc=15.00"
+    },
+    {
+      "teste": "CHAVES_SIMPLES tem camera_virtual_backend",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "CHAVES_SIMPLES tem camera_virtual_nome",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "desejo traz backend auto por padrao",
+      "passou": true,
+      "detalhe": "='auto'"
+    },
+    {
+      "teste": "desejo traz nome None por padrao",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "recorte 1.5x e quadrado (90x90)",
+      "passou": true,
+      "detalhe": "shape=(90, 90)"
+    },
+    {
+      "teste": "recorte 1.5x comeca em (80, 85)",
+      "passou": true,
+      "detalhe": "origem=(80, 85)"
+    },
+    {
+      "teste": "recorte na borda nao sai do quadro",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "recorte < 40 px devolve None",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "mapear recorte soma a origem e reescala o z",
+      "passou": true,
+      "detalhe": "p=[110.0, 70.0, 16.0]"
+    },
+    {
+      "teste": "titulo da janela unica",
+      "passou": true,
+      "detalhe": "='Contato Visual 1.1'"
+    },
+    {
+      "teste": "secoes do painel na ordem dele",
+      "passou": true,
+      "detalhe": "=['Fonte de vídeo', 'Cor da íris (lentes)', 'Brilho dos olhos (overlay)', 'Resolução', 'Tela dividida', 'Contorno do rosto', 'Contato', 'Temporização do contato', 'Calibração', 'Proteções', 'Câmera', 'Câmera virtual', 'Centro e olhar para baixo', 'Prévia e saída', 'Estado']"
+    },
+    {
+      "teste": "previa vira imagem no Label",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "conversao da previa medida (< 50 ms)",
+      "passou": true,
+      "detalhe": "ms=[6.99]"
+    },
+    {
+      "teste": "conversao direta usa pillow (esta no .venv)",
+      "passou": true,
+      "detalhe": "metodo=pillow"
+    },
+    {
+      "teste": "tecla 'g' chega na fila do loop",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "fila vazia devolve 0xFF",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "painel tem Entry (nome da camera virtual)",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "tecla com Entry focado nao vira atalho",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "pulo adaptativo: sem conversao quando pular > 0",
+      "passou": true,
+      "detalhe": "n 0->0"
+    }
+  ]
+}

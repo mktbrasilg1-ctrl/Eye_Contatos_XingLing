@@ -1,0 +1,159 @@
+{
+  "cenario": "sete",
+  "video": "v04_telefone_tela.mp4",
+  "segmentos": [
+    {
+      "modo_pedido": "warp",
+      "quadros": 122,
+      "stats": {
+        "n": 122,
+        "por_modo": {
+          "warp": {
+            "n": 122,
+            "com_rosto": 122,
+            "corrigindo_pct": 100.0,
+            "forca_media": 0.699,
+            "forca_max": 0.7,
+            "estados": {
+              "corrigindo  70% [warp] | pouca luz: acenda mais luz | centralize o rosto": 118,
+              "corrigindo  69% [warp] | pouca luz: acenda mais luz | centralize o rosto": 2,
+              "corrigindo  67% [warp] | pouca luz: acenda mais luz | centralize o rosto": 2
+            },
+            "fora_centro_pct": 100.0,
+            "dist_centro_media": 140.1,
+            "vezes_contorno_fim": 152,
+            "vezes_plano_b_fim": 0,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": true,
+            "luz_media": 0.4154581129550934
+          }
+        }
+      },
+      "intervalos_previa": {
+        "n": 120,
+        "media_ms": 18.65,
+        "p50_ms": 17.84,
+        "p90_ms": 43.71,
+        "max_ms": 56.72
+      },
+      "fotos": {
+        "previa": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v04-warp_previa.png",
+        "janela": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v04-warp_janela.png"
+      }
+    },
+    {
+      "modo_pedido": "geometric",
+      "quadros": 121,
+      "stats": {
+        "n": 121,
+        "por_modo": {
+          "warp": {
+            "n": 1,
+            "com_rosto": 1,
+            "corrigindo_pct": 100.0,
+            "forca_media": 0.699,
+            "forca_max": 0.699,
+            "estados": {
+              "corrigindo  70% [warp] | pouca luz: acenda mais luz | centralize o rosto": 1
+            },
+            "fora_centro_pct": 100.0,
+            "dist_centro_media": 72.8,
+            "vezes_contorno_fim": 166,
+            "vezes_plano_b_fim": 0,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": true,
+            "luz_media": 0.4088611602783203
+          },
+          "geometric": {
+            "n": 120,
+            "com_rosto": 120,
+            "corrigindo_pct": 86.7,
+            "forca_media": 0.53,
+            "forca_max": 0.7,
+            "estados": {
+              "corrigindo  70% [geometric] | pouca luz: acenda mais luz | centralize o rosto": 29,
+              "olhando longe/piscando: sem correcao | pouca luz: acenda mais luz | centralize o rosto": 16,
+              "corrigindo  70% [geometric] | cabeca inclinada -22 graus | pouca luz: acenda mais luz | centralize o rosto": 10,
+              "corrigindo  70% [geometric] | cabeca inclinada -29 graus | pouca luz: acenda mais luz | centralize o rosto": 10,
+              "corrigindo  70% [geometric] | centralize o rosto": 9
+            },
+            "fora_centro_pct": 100.0,
+            "dist_centro_media": 125.8,
+            "vezes_contorno_fim": 286,
+            "vezes_plano_b_fim": 22,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": true,
+            "luz_media": 0.4091467261314392
+          }
+        }
+      },
+      "intervalos_previa": {
+        "n": 119,
+        "media_ms": 15.96,
+        "p50_ms": 16.49,
+        "p90_ms": 37.68,
+        "max_ms": 57.62
+      },
+      "fotos": {
+        "previa": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v04-geometric_previa.png",
+        "janela": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v04-geometric_janela.png"
+      }
+    },
+    {
+      "modo_pedido": "overlay",
+      "quadros": 121,
+      "stats": {
+        "n": 121,
+        "por_modo": {
+          "overlay": {
+            "n": 121,
+            "com_rosto": 121,
+            "corrigindo_pct": 100.0,
+            "forca_media": 0.7,
+            "forca_max": 0.7,
+            "estados": {
+              "corrigindo  70% [overlay] | centralize o rosto": 119,
+              "corrigindo  69% [overlay] | centralize o rosto": 2
+            },
+            "fora_centro_pct": 100.0,
+            "dist_centro_media": 142.4,
+            "vezes_contorno_fim": 422,
+            "vezes_plano_b_fim": 22,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": true,
+            "luz_media": 0.4091467261314392
+          }
+        }
+      },
+      "intervalos_previa": {
+        "n": 119,
+        "media_ms": 18.57,
+        "p50_ms": 18.52,
+        "p90_ms": 42.63,
+        "max_ms": 53.44
+      },
+      "fotos": {
+        "previa": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v04-overlay_previa.png",
+        "janela": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v04-overlay_janela.png"
+      }
+    }
+  ],
+  "loop_voltas_detectadas": 1,
+  "pos_max": 277.0,
+  "encerrou": true,
+  "stdout": "2026-12-05 18:17:24,106 INFO Contato Visual 1.2 | camera=0 640x480 threads=1 pular=1 fonte=arquivo\n2026-12-05 18:17:24,278 INFO fonte arquivo aberta: /home/hatch/workspace/repos/Nvidia_Broadcast_XingLing/projeto-contato-visual/teste_video/videos/v04_telefone_tela.mp4\nTeclas (clique na janela antes): C calibrar | G liga/desliga | V modo warp/geometric/overlay/desligado | H reflexo | O oclusao | A/B brilho auto | T temporizar contato | +/- forca | L alcance | M meu modelo | R gravar/parar | K apagar calibracao | I cor da iris | X/D tela dividida | S configuracoes (janela) | E estado do contato (Semi/Full/No) | N contorno do rosto | Q sair (Esc tambem sai)\n2026-12-05 18:17:26,648 INFO pouca luz no ambiente (lum 0.40); acenda mais luz\n2026-12-05 18:17:27,649 INFO pouca luz no ambiente (lum 0.42); acenda mais luz\n2026-12-05 18:17:28,665 INFO pouca luz no ambiente (lum 0.42); acenda mais luz\n2026-12-05 18:17:29,666 INFO pouca luz no ambiente (lum 0.41); acenda mais luz\n2026-12-05 18:17:30,687 INFO pouca luz no ambiente (lum 0.41); acenda mais luz\n",
+  "erro_main": null,
+  "quando": "2026-12-05 18:17:34"
+}

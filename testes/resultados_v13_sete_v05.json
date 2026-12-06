@@ -1,0 +1,180 @@
+{
+  "cenario": "sete",
+  "video": "v05_oculos_tela.mp4",
+  "segmentos": [
+    {
+      "modo_pedido": "warp",
+      "quadros": 122,
+      "stats": {
+        "n": 122,
+        "por_modo": {
+          "warp": {
+            "n": 122,
+            "com_rosto": 122,
+            "corrigindo_pct": 100.0,
+            "forca_media": 0.7,
+            "forca_max": 0.7,
+            "estados": {
+              "corrigindo  70% [warp] | rosto pequeno: chegue mais perto da camera | centralize o rosto": 122
+            },
+            "fora_centro_pct": 100.0,
+            "dist_centro_media": 76.7,
+            "vezes_contorno_fim": 152,
+            "vezes_plano_b_fim": 0,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": false,
+            "luz_media": 0.662018358707428
+          }
+        }
+      },
+      "intervalos_previa": {
+        "n": 120,
+        "media_ms": 17.23,
+        "p50_ms": 16.55,
+        "p90_ms": 44.36,
+        "max_ms": 52.76
+      },
+      "fotos": {
+        "previa": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v05-warp_previa.png",
+        "janela": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v05-warp_janela.png"
+      }
+    },
+    {
+      "modo_pedido": "geometric",
+      "quadros": 121,
+      "stats": {
+        "n": 121,
+        "por_modo": {
+          "warp": {
+            "n": 1,
+            "com_rosto": 1,
+            "corrigindo_pct": 100.0,
+            "forca_media": 0.7,
+            "forca_max": 0.7,
+            "estados": {
+              "corrigindo  70% [warp] | rosto pequeno: chegue mais perto da camera | centralize o rosto": 1
+            },
+            "fora_centro_pct": 100.0,
+            "dist_centro_media": 81.8,
+            "vezes_contorno_fim": 165,
+            "vezes_plano_b_fim": 0,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": false,
+            "luz_media": 0.6746746301651001
+          },
+          "geometric": {
+            "n": 120,
+            "com_rosto": 120,
+            "corrigindo_pct": 88.3,
+            "forca_media": 0.579,
+            "forca_max": 0.7,
+            "estados": {
+              "corrigindo  70% [geometric] | rosto pequeno: chegue mais perto da camera | centralize o rosto": 70,
+              "olhando longe/piscando: sem correcao | rosto pequeno: chegue mais perto da camera | centralize o rosto": 14,
+              "corrigindo  70% [geometric] | rosto pequeno: chegue mais perto da camera | cabeca inclinada -20 graus | centralize o rosto": 4,
+              "corrigindo  65% [geometric] | rosto pequeno: chegue mais perto da camera | centralize o rosto": 3,
+              "corrigindo  51% [geometric] | rosto pequeno: chegue mais perto da camera | centralize o rosto": 2
+            },
+            "fora_centro_pct": 100.0,
+            "dist_centro_media": 74.9,
+            "vezes_contorno_fim": 285,
+            "vezes_plano_b_fim": 28,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": false,
+            "luz_media": 0.6672151684761047
+          }
+        }
+      },
+      "intervalos_previa": {
+        "n": 119,
+        "media_ms": 13.56,
+        "p50_ms": 14.66,
+        "p90_ms": 32.07,
+        "max_ms": 50.19
+      },
+      "fotos": {
+        "previa": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v05-geometric_previa.png",
+        "janela": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v05-geometric_janela.png"
+      }
+    },
+    {
+      "modo_pedido": "overlay",
+      "quadros": 121,
+      "stats": {
+        "n": 121,
+        "por_modo": {
+          "geometric": {
+            "n": 1,
+            "com_rosto": 0,
+            "corrigindo_pct": 0.0,
+            "forca_media": 0.0,
+            "forca_max": 0.0,
+            "estados": {
+              "sem rosto": 1
+            },
+            "fora_centro_pct": 100.0,
+            "dist_centro_media": 71.4,
+            "vezes_contorno_fim": 289,
+            "vezes_plano_b_fim": 36,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": false,
+            "luz_media": 0.6672151684761047
+          },
+          "overlay": {
+            "n": 120,
+            "com_rosto": 104,
+            "corrigindo_pct": 100.0,
+            "forca_media": 0.607,
+            "forca_max": 0.7,
+            "estados": {
+              "corrigindo  70% [overlay] | rosto pequeno: chegue mais perto da camera | centralize o rosto": 91,
+              "sem rosto": 16,
+              "corrigindo  70% [overlay] | rosto pequeno: chegue mais perto da camera | cabeca inclinada -19 graus | centralize o rosto": 8,
+              "corrigindo  70% [overlay] | rosto pequeno: chegue mais perto da camera | cabeca inclinada -20 graus | centralize o rosto": 4,
+              "corrigindo  69% [overlay] | rosto pequeno: chegue mais perto da camera | centralize o rosto": 1
+            },
+            "fora_centro_pct": 100.0,
+            "dist_centro_media": 72.7,
+            "vezes_contorno_fim": 393,
+            "vezes_plano_b_fim": 36,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": false,
+            "luz_media": 0.6672151684761047
+          }
+        }
+      },
+      "intervalos_previa": {
+        "n": 119,
+        "media_ms": 15.37,
+        "p50_ms": 14.84,
+        "p90_ms": 38.86,
+        "max_ms": 64.55
+      },
+      "fotos": {
+        "previa": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v05-overlay_previa.png",
+        "janela": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v05-overlay_janela.png"
+      }
+    }
+  ],
+  "loop_voltas_detectadas": 0,
+  "pos_max": 438.0,
+  "encerrou": true,
+  "stdout": "2026-12-05 18:17:36,154 INFO Contato Visual 1.2 | camera=0 640x480 threads=1 pular=1 fonte=arquivo\n2026-12-05 18:17:36,352 INFO fonte arquivo aberta: /home/hatch/workspace/repos/Nvidia_Broadcast_XingLing/projeto-contato-visual/teste_video/videos/v05_oculos_tela.mp4\nTeclas (clique na janela antes): C calibrar | G liga/desliga | V modo warp/geometric/overlay/desligado | H reflexo | O oclusao | A/B brilho auto | T temporizar contato | +/- forca | L alcance | M meu modelo | R gravar/parar | K apagar calibracao | I cor da iris | X/D tela dividida | S configuracoes (janela) | E estado do contato (Semi/Full/No) | N contorno do rosto | Q sair (Esc tambem sai)\n",
+  "erro_main": null,
+  "quando": "2026-12-05 18:17:45"
+}

@@ -1,0 +1,135 @@
+{
+  "versao": "1.2",
+  "testes": [
+    {
+      "teste": "versao 1.2",
+      "passou": true,
+      "detalhe": "1.2"
+    },
+    {
+      "teste": "padrao previa_largura 640",
+      "passou": true,
+      "detalhe": "640"
+    },
+    {
+      "teste": "padrao previa_intervalo_ms 33",
+      "passou": true,
+      "detalhe": "33"
+    },
+    {
+      "teste": "carregar_config traz os padroes",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "--help lista --previa-largura",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "--help lista --previa-intervalo-ms",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "--help sai 0",
+      "passou": true,
+      "detalhe": "exit=0"
+    },
+    {
+      "teste": "janela le intervalo 66 do cfg",
+      "passou": true,
+      "detalhe": "66"
+    },
+    {
+      "teste": "janela usa 33 sem a chave no cfg",
+      "passou": true,
+      "detalhe": "33"
+    },
+    {
+      "teste": "resize previa para 640px",
+      "passou": true,
+      "detalhe": "(480, 640, 3)"
+    },
+    {
+      "teste": "resize previa para 480px",
+      "passou": true,
+      "detalhe": "(360, 480, 3)"
+    },
+    {
+      "teste": "resize previa para 320px",
+      "passou": true,
+      "detalhe": "(240, 320, 3)"
+    },
+    {
+      "teste": "unica devolve previa_largura 480",
+      "passou": true,
+      "detalhe": "480"
+    },
+    {
+      "teste": "unica devolve previa_intervalo_ms 66",
+      "passou": true,
+      "detalhe": "66"
+    },
+    {
+      "teste": "unica 480/66 mostra quadros",
+      "passou": true,
+      "detalhe": "276 quadros"
+    },
+    {
+      "teste": "unica 480/66 converte a previa",
+      "passou": true,
+      "detalhe": "n=55 media=2.78 ms"
+    },
+    {
+      "teste": "resultados_v12_perfil.json existe",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "veredito do perfil e REJEITADO",
+      "passou": true,
+      "detalhe": "REJEITADO: o BlazeFace full-range NAO aj"
+    },
+    {
+      "teste": "perfil registra v07 full-range 0%",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "resultados_v12_perfil_fullrange.json existe",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "INSTALACAO.md existe em programa/",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "INSTALACAO.md existe no repositorio",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "INSTALACAO.md identico nos dois lugares",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "INSTALACAO.md cita o link oficial do face_landmarker",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "INSTALACAO.md cita a origem do warp.onnx (Icontact)",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "verificar.py existe em programa/",
+      "passou": true,
+      "detalhe": ""
+    }
+  ]
+}

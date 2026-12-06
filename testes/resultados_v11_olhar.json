@@ -1,0 +1,302 @@
+{
+  "A_olhar1.0_teto0.35": {
+    "v02_olhando_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 2.97,
+      "lum_olho_antes_media": 68.89,
+      "lum_olho_depois_media": 69.45,
+      "ms_total_media": 13.6,
+      "desloc_rel_medio": 0.042,
+      "desloc_rel_p90": 0.092,
+      "desloc_rel_max": 0.11,
+      "borda_media": 1.98,
+      "borda_p90": 2.96
+    },
+    "v04_telefone_tela.mp4": {
+      "corrigindo_pct": 93.5,
+      "diff_olho_media": 2.61,
+      "lum_olho_antes_media": 86.94,
+      "lum_olho_depois_media": 87.44,
+      "ms_total_media": 11.7,
+      "desloc_rel_medio": 0.063,
+      "desloc_rel_p90": 0.134,
+      "desloc_rel_max": 0.191,
+      "borda_media": 2.91,
+      "borda_p90": 5.76
+    },
+    "v05_oculos_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 2.84,
+      "lum_olho_antes_media": 65.25,
+      "lum_olho_depois_media": 65.76,
+      "ms_total_media": 12.5,
+      "desloc_rel_medio": 0.173,
+      "desloc_rel_p90": 0.35,
+      "desloc_rel_max": 0.35,
+      "borda_media": 3.15,
+      "borda_p90": 5.92
+    },
+    "v06_oculos_luz_fraca.mp4": {
+      "corrigindo_pct": 79.9,
+      "diff_olho_media": 4.11,
+      "lum_olho_antes_media": 61.17,
+      "lum_olho_depois_media": 62.92,
+      "ms_total_media": 16.7,
+      "desloc_rel_medio": 0.084,
+      "desloc_rel_p90": 0.169,
+      "desloc_rel_max": 0.245,
+      "borda_media": 3.1,
+      "borda_p90": 6.4
+    }
+  },
+  "B_olhar1.5_teto0.35": {
+    "v02_olhando_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 3.16,
+      "lum_olho_antes_media": 68.89,
+      "lum_olho_depois_media": 69.33,
+      "ms_total_media": 13.0,
+      "desloc_rel_medio": 0.064,
+      "desloc_rel_p90": 0.137,
+      "desloc_rel_max": 0.164,
+      "borda_media": 2.49,
+      "borda_p90": 3.7
+    },
+    "v04_telefone_tela.mp4": {
+      "corrigindo_pct": 93.5,
+      "diff_olho_media": 2.72,
+      "lum_olho_antes_media": 86.94,
+      "lum_olho_depois_media": 87.37,
+      "ms_total_media": 13.2,
+      "desloc_rel_medio": 0.082,
+      "desloc_rel_p90": 0.139,
+      "desloc_rel_max": 0.187,
+      "borda_media": 3.45,
+      "borda_p90": 6.39
+    },
+    "v05_oculos_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 2.87,
+      "lum_olho_antes_media": 65.25,
+      "lum_olho_depois_media": 65.76,
+      "ms_total_media": 11.6,
+      "desloc_rel_medio": 0.184,
+      "desloc_rel_p90": 0.35,
+      "desloc_rel_max": 0.35,
+      "borda_media": 3.33,
+      "borda_p90": 6.36
+    },
+    "v06_oculos_luz_fraca.mp4": {
+      "corrigindo_pct": 79.9,
+      "diff_olho_media": 4.36,
+      "lum_olho_antes_media": 61.17,
+      "lum_olho_depois_media": 62.86,
+      "ms_total_media": 16.7,
+      "desloc_rel_medio": 0.126,
+      "desloc_rel_p90": 0.254,
+      "desloc_rel_max": 0.35,
+      "borda_media": 3.83,
+      "borda_p90": 7.79
+    }
+  },
+  "C_olhar2.0_teto0.35": {
+    "v02_olhando_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 3.31,
+      "lum_olho_antes_media": 68.89,
+      "lum_olho_depois_media": 69.19,
+      "ms_total_media": 12.4,
+      "desloc_rel_medio": 0.085,
+      "desloc_rel_p90": 0.183,
+      "desloc_rel_max": 0.219,
+      "borda_media": 2.87,
+      "borda_p90": 4.67
+    },
+    "v04_telefone_tela.mp4": {
+      "corrigindo_pct": 93.5,
+      "diff_olho_media": 2.83,
+      "lum_olho_antes_media": 86.94,
+      "lum_olho_depois_media": 87.29,
+      "ms_total_media": 12.7,
+      "desloc_rel_medio": 0.101,
+      "desloc_rel_p90": 0.171,
+      "desloc_rel_max": 0.205,
+      "borda_media": 3.81,
+      "borda_p90": 6.79
+    },
+    "v05_oculos_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 2.9,
+      "lum_olho_antes_media": 65.25,
+      "lum_olho_depois_media": 65.76,
+      "ms_total_media": 12.0,
+      "desloc_rel_medio": 0.196,
+      "desloc_rel_p90": 0.35,
+      "desloc_rel_max": 0.35,
+      "borda_media": 3.44,
+      "borda_p90": 6.44
+    },
+    "v06_oculos_luz_fraca.mp4": {
+      "corrigindo_pct": 79.9,
+      "diff_olho_media": 4.51,
+      "lum_olho_antes_media": 61.17,
+      "lum_olho_depois_media": 62.79,
+      "ms_total_media": 16.3,
+      "desloc_rel_medio": 0.164,
+      "desloc_rel_p90": 0.338,
+      "desloc_rel_max": 0.35,
+      "borda_media": 4.36,
+      "borda_p90": 8.02
+    }
+  },
+  "D_olhar1.0_teto0.50": {
+    "v02_olhando_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 2.97,
+      "lum_olho_antes_media": 68.89,
+      "lum_olho_depois_media": 69.45,
+      "ms_total_media": 12.9,
+      "desloc_rel_medio": 0.042,
+      "desloc_rel_p90": 0.092,
+      "desloc_rel_max": 0.11,
+      "borda_media": 1.98,
+      "borda_p90": 2.96
+    },
+    "v04_telefone_tela.mp4": {
+      "corrigindo_pct": 93.5,
+      "diff_olho_media": 2.61,
+      "lum_olho_antes_media": 86.94,
+      "lum_olho_depois_media": 87.44,
+      "ms_total_media": 12.7,
+      "desloc_rel_medio": 0.063,
+      "desloc_rel_p90": 0.134,
+      "desloc_rel_max": 0.191,
+      "borda_media": 2.91,
+      "borda_p90": 5.76
+    },
+    "v05_oculos_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 2.82,
+      "lum_olho_antes_media": 65.25,
+      "lum_olho_depois_media": 65.76,
+      "ms_total_media": 11.5,
+      "desloc_rel_medio": 0.186,
+      "desloc_rel_p90": 0.429,
+      "desloc_rel_max": 0.472,
+      "borda_media": 2.72,
+      "borda_p90": 5.61
+    },
+    "v06_oculos_luz_fraca.mp4": {
+      "corrigindo_pct": 79.9,
+      "diff_olho_media": 4.11,
+      "lum_olho_antes_media": 61.17,
+      "lum_olho_depois_media": 62.92,
+      "ms_total_media": 16.7,
+      "desloc_rel_medio": 0.084,
+      "desloc_rel_p90": 0.169,
+      "desloc_rel_max": 0.245,
+      "borda_media": 3.1,
+      "borda_p90": 6.4
+    }
+  },
+  "E_olhar1.5_teto0.50": {
+    "v02_olhando_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 3.16,
+      "lum_olho_antes_media": 68.89,
+      "lum_olho_depois_media": 69.33,
+      "ms_total_media": 13.9,
+      "desloc_rel_medio": 0.064,
+      "desloc_rel_p90": 0.137,
+      "desloc_rel_max": 0.164,
+      "borda_media": 2.49,
+      "borda_p90": 3.7
+    },
+    "v04_telefone_tela.mp4": {
+      "corrigindo_pct": 93.5,
+      "diff_olho_media": 2.72,
+      "lum_olho_antes_media": 86.94,
+      "lum_olho_depois_media": 87.37,
+      "ms_total_media": 12.2,
+      "desloc_rel_medio": 0.082,
+      "desloc_rel_p90": 0.139,
+      "desloc_rel_max": 0.187,
+      "borda_media": 3.45,
+      "borda_p90": 6.39
+    },
+    "v05_oculos_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 2.85,
+      "lum_olho_antes_media": 65.25,
+      "lum_olho_depois_media": 65.76,
+      "ms_total_media": 11.6,
+      "desloc_rel_medio": 0.197,
+      "desloc_rel_p90": 0.429,
+      "desloc_rel_max": 0.485,
+      "borda_media": 2.88,
+      "borda_p90": 5.87
+    },
+    "v06_oculos_luz_fraca.mp4": {
+      "corrigindo_pct": 79.9,
+      "diff_olho_media": 4.36,
+      "lum_olho_antes_media": 61.17,
+      "lum_olho_depois_media": 62.86,
+      "ms_total_media": 17.0,
+      "desloc_rel_medio": 0.126,
+      "desloc_rel_p90": 0.254,
+      "desloc_rel_max": 0.367,
+      "borda_media": 3.83,
+      "borda_p90": 7.79
+    }
+  },
+  "F_olhar2.0_teto0.70": {
+    "v02_olhando_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 3.31,
+      "lum_olho_antes_media": 68.89,
+      "lum_olho_depois_media": 69.19,
+      "ms_total_media": 12.9,
+      "desloc_rel_medio": 0.085,
+      "desloc_rel_p90": 0.183,
+      "desloc_rel_max": 0.219,
+      "borda_media": 2.87,
+      "borda_p90": 4.67
+    },
+    "v04_telefone_tela.mp4": {
+      "corrigindo_pct": 93.5,
+      "diff_olho_media": 2.83,
+      "lum_olho_antes_media": 86.94,
+      "lum_olho_depois_media": 87.29,
+      "ms_total_media": 12.5,
+      "desloc_rel_medio": 0.101,
+      "desloc_rel_p90": 0.171,
+      "desloc_rel_max": 0.205,
+      "borda_media": 3.81,
+      "borda_p90": 6.79
+    },
+    "v05_oculos_tela.mp4": {
+      "corrigindo_pct": 100.0,
+      "diff_olho_media": 2.88,
+      "lum_olho_antes_media": 65.25,
+      "lum_olho_depois_media": 65.76,
+      "ms_total_media": 10.5,
+      "desloc_rel_medio": 0.209,
+      "desloc_rel_p90": 0.422,
+      "desloc_rel_max": 0.515,
+      "borda_media": 2.94,
+      "borda_p90": 6.08
+    },
+    "v06_oculos_luz_fraca.mp4": {
+      "corrigindo_pct": 79.9,
+      "diff_olho_media": 4.52,
+      "lum_olho_antes_media": 61.17,
+      "lum_olho_depois_media": 62.79,
+      "ms_total_media": 17.1,
+      "desloc_rel_medio": 0.168,
+      "desloc_rel_p90": 0.338,
+      "desloc_rel_max": 0.489,
+      "borda_media": 4.34,
+      "borda_p90": 7.97
+    }
+  }
+}

@@ -1,0 +1,576 @@
+{
+ "videos": {
+  "v01_videoconferencia.mp4": {
+   "video": "v01_videoconferencia.mp4",
+   "n_quadros": 200,
+   "base_video_pct": 0.0,
+   "base_imagem_pct": 0.0,
+   "task_full": {
+    "caixa_pct": 68.0,
+    "ms_caixa": {
+     "n": 200,
+     "media": 5.817,
+     "p90": 6.289,
+     "max": 10.532
+    }
+   },
+   "task_curto": {
+    "caixa_pct": 89.5,
+    "ms_caixa": {
+     "n": 200,
+     "media": 2.955,
+     "p90": 2.65,
+     "max": 54.326
+    }
+   },
+   "litert_full": {
+    "caixa_pct": 75.5,
+    "ms_caixa": {
+     "n": 200,
+     "media": 4.598,
+     "p90": 4.577,
+     "max": 36.145
+    }
+   },
+   "acordo_task_litert": {
+    "n_ambos": 126,
+    "iou_medio": 0.845,
+    "iou_min": 0.469
+   },
+   "recorte": {
+    "task_full": {
+     "1.2": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 6.81
+      },
+      "video": {
+       "pct": 0.0,
+       "ms_media": 6.72
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 10.07
+      },
+      "video": {
+       "pct": 0.0,
+       "ms_media": 10.2
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 10.5
+      },
+      "video": {
+       "pct": 0.0,
+       "ms_media": 10.58
+      }
+     }
+    },
+    "task_curto": {
+     "1.2": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 7.77
+      },
+      "video": {
+       "pct": 0.0,
+       "ms_media": 7.76
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 10.38
+      },
+      "video": {
+       "pct": 0.0,
+       "ms_media": 10.43
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 0.5,
+       "ms_media": 10.56
+      },
+      "video": {
+       "pct": 0.5,
+       "ms_media": 10.63
+      }
+     }
+    },
+    "litert_full": {
+     "1.2": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 5.63
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 9.78
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 10.47
+      }
+     }
+    }
+   }
+  },
+  "v03_fone_tela.mp4": {
+   "video": "v03_fone_tela.mp4",
+   "n_quadros": 200,
+   "base_video_pct": 8.0,
+   "base_imagem_pct": 11.5,
+   "task_full": {
+    "caixa_pct": 100.0,
+    "ms_caixa": {
+     "n": 200,
+     "media": 5.653,
+     "p90": 5.962,
+     "max": 6.581
+    }
+   },
+   "task_curto": {
+    "caixa_pct": 100.0,
+    "ms_caixa": {
+     "n": 200,
+     "media": 2.662,
+     "p90": 2.594,
+     "max": 19.902
+    }
+   },
+   "litert_full": {
+    "caixa_pct": 100.0,
+    "ms_caixa": {
+     "n": 200,
+     "media": 4.696,
+     "p90": 5.027,
+     "max": 5.962
+    }
+   },
+   "acordo_task_litert": {
+    "n_ambos": 200,
+    "iou_medio": 0.858,
+    "iou_min": 0.743
+   },
+   "recorte": {
+    "task_full": {
+     "1.2": {
+      "imagem": {
+       "pct": 8.0,
+       "ms_media": 10.74
+      },
+      "video": {
+       "pct": 7.5,
+       "ms_media": 10.82
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 13.5,
+       "ms_media": 10.78
+      },
+      "video": {
+       "pct": 8.0,
+       "ms_media": 10.62
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 6.5,
+       "ms_media": 10.54
+      },
+      "video": {
+       "pct": 4.5,
+       "ms_media": 10.48
+      }
+     }
+    },
+    "task_curto": {
+     "1.2": {
+      "imagem": {
+       "pct": 25.0,
+       "ms_media": 11.31
+      },
+      "video": {
+       "pct": 22.0,
+       "ms_media": 11.22
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 38.5,
+       "ms_media": 11.36
+      },
+      "video": {
+       "pct": 21.5,
+       "ms_media": 10.9
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 5.5,
+       "ms_media": 10.73
+      },
+      "video": {
+       "pct": 4.0,
+       "ms_media": 10.32
+      }
+     }
+    },
+    "litert_full": {
+     "1.2": {
+      "imagem": {
+       "pct": 2.0,
+       "ms_media": 10.45
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 16.0,
+       "ms_media": 10.91
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 6.5,
+       "ms_media": 10.56
+      }
+     }
+    }
+   }
+  },
+  "v07_lado_oculos.mp4": {
+   "video": "v07_lado_oculos.mp4",
+   "n_quadros": 200,
+   "base_video_pct": 28.5,
+   "base_imagem_pct": 38.0,
+   "task_full": {
+    "caixa_pct": 0.0,
+    "ms_caixa": {
+     "n": 200,
+     "media": 5.395,
+     "p90": 5.672,
+     "max": 7.867
+    }
+   },
+   "task_curto": {
+    "caixa_pct": 81.0,
+    "ms_caixa": {
+     "n": 200,
+     "media": 2.538,
+     "p90": 2.394,
+     "max": 27.4
+    }
+   },
+   "litert_full": {
+    "caixa_pct": 0.0,
+    "ms_caixa": {
+     "n": 200,
+     "media": 4.435,
+     "p90": 4.585,
+     "max": 9.061
+    }
+   },
+   "acordo_task_litert": {
+    "n_ambos": 0,
+    "iou_medio": 0.0,
+    "iou_min": 0.0
+   },
+   "recorte": {
+    "task_full": {
+     "1.2": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 0.0
+      },
+      "video": {
+       "pct": 0.0,
+       "ms_media": 0.0
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 0.0
+      },
+      "video": {
+       "pct": 0.0,
+       "ms_media": 0.0
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 0.0
+      },
+      "video": {
+       "pct": 0.0,
+       "ms_media": 0.0
+      }
+     }
+    },
+    "task_curto": {
+     "1.2": {
+      "imagem": {
+       "pct": 0.5,
+       "ms_media": 2.51
+      },
+      "video": {
+       "pct": 2.5,
+       "ms_media": 3.65
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 5.5,
+       "ms_media": 3.73
+      },
+      "video": {
+       "pct": 6.0,
+       "ms_media": 3.73
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 14.0,
+       "ms_media": 6.32
+      },
+      "video": {
+       "pct": 12.0,
+       "ms_media": 6.37
+      }
+     }
+    },
+    "litert_full": {
+     "1.2": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 0.0
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 0.0
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 0.0,
+       "ms_media": 0.0
+      }
+     }
+    }
+   }
+  },
+  "v02_olhando_tela.mp4": {
+   "video": "v02_olhando_tela.mp4",
+   "n_quadros": 200,
+   "base_video_pct": 100.0,
+   "base_imagem_pct": 100.0,
+   "task_full": {
+    "caixa_pct": 100.0,
+    "ms_caixa": {
+     "n": 200,
+     "media": 5.671,
+     "p90": 6.069,
+     "max": 14.423
+    }
+   },
+   "task_curto": {
+    "caixa_pct": 100.0,
+    "ms_caixa": {
+     "n": 200,
+     "media": 3.01,
+     "p90": 2.987,
+     "max": 32.376
+    }
+   },
+   "litert_full": {
+    "caixa_pct": 100.0,
+    "ms_caixa": {
+     "n": 200,
+     "media": 4.56,
+     "p90": 4.961,
+     "max": 5.825
+    }
+   },
+   "acordo_task_litert": {
+    "n_ambos": 200,
+    "iou_medio": 0.902,
+    "iou_min": 0.841
+   },
+   "recorte": {
+    "task_full": {
+     "1.2": {
+      "imagem": {
+       "pct": 100.0,
+       "ms_media": 12.91
+      },
+      "video": {
+       "pct": 100.0,
+       "ms_media": 13.47
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 100.0,
+       "ms_media": 12.71
+      },
+      "video": {
+       "pct": 99.0,
+       "ms_media": 11.59
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 100.0,
+       "ms_media": 12.67
+      },
+      "video": {
+       "pct": 1.0,
+       "ms_media": 9.03
+      }
+     }
+    },
+    "task_curto": {
+     "1.2": {
+      "imagem": {
+       "pct": 100.0,
+       "ms_media": 13.16
+      },
+      "video": {
+       "pct": 100.0,
+       "ms_media": 13.2
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 100.0,
+       "ms_media": 12.91
+      },
+      "video": {
+       "pct": 100.0,
+       "ms_media": 12.14
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 100.0,
+       "ms_media": 12.86
+      },
+      "video": {
+       "pct": 24.0,
+       "ms_media": 9.84
+      }
+     }
+    },
+    "litert_full": {
+     "1.2": {
+      "imagem": {
+       "pct": 100.0,
+       "ms_media": 13.44
+      }
+     },
+     "1.5": {
+      "imagem": {
+       "pct": 100.0,
+       "ms_media": 13.08
+      }
+     },
+     "2.0": {
+      "imagem": {
+       "pct": 100.0,
+       "ms_media": 12.98
+      }
+     }
+    }
+   }
+  }
+ },
+ "acordo_task_litert": {
+  "n_quadros": 16,
+  "n_ambos": 9,
+  "n_so_task": 1,
+  "n_so_litert": 0,
+  "iou_medio": 0.881,
+  "iou_min": 0.809,
+  "diff_score_media": 0.035,
+  "diff_score_max": 0.106
+ },
+ "experimento": "E-V12-1: BlazeFace full-range no perfil — task mediapipe 1.3.0 vs TFLite direto (LiteRT, decodificacao CenterNet na mao) vs BlazeFace curto (task 1.3.0); landmarker no recorte, margens 1,2/1,5/2,0, bracos IMAGE (direto, sem reuso) e VIDEO (Rosto, igual a v1.1)",
+ "baseline_v11": {
+  "fonte": "indicadores/resultados_v11_perfil.json (mediapipe 0.10.32, .venv pinado)",
+  "caixa_curto_pct": {
+   "v01_videoconferencia.mp4": 89.5,
+   "v03_fone_tela.mp4": 100.0,
+   "v07_lado_oculos.mp4": 81.0
+  },
+  "recorte_curto_pct": {
+   "v01_videoconferencia.mp4": {
+    "1.2": 0.0,
+    "1.5": 0.0,
+    "2.0": 0.5
+   },
+   "v03_fone_tela.mp4": {
+    "1.2": 22.0,
+    "1.5": 21.5,
+    "2.0": 4.0
+   },
+   "v07_lado_oculos.mp4": {
+    "1.2": 2.5,
+    "1.5": 6.0,
+    "2.0": 12.0
+   }
+  },
+  "base_pct": {
+   "v01_videoconferencia.mp4": 0.0,
+   "v03_fone_tela.mp4": 37.3,
+   "v07_lado_oculos.mp4": 65.7
+  }
+ },
+ "veredito": "REJEITADO: o BlazeFace full-range NAO ajuda no perfil — e piora. Caixas: v01 68,0% (curto 89,5%), v03 100% (100%), v07 0,0% (curto 81,0%). Landmarks no recorte (braco IMAGE, direto, sem reuso): v03 full 8,0/13,5/6,5% (margens 1,2/1,5/2,0) contra curto 25,0/38,5/5,5%; v07 full 0% (sem caixa) contra curto 0,5/5,5/14,0%; v01 0% nos dois. Custo: 5,4-5,8 ms/caixa (curto 2,5-3,0 ms) — dentro do orcamento, mas por um resultado pior. Os dois caminhos concordam (task 1.3.0 e LiteRT direto: IoU medio 0,88, v07 0% nos dois) — o problema e o MODELO full-range, nao a plumbing. O gargalo continua sendo o landmarker, como na v1.1. Aceitar o limite (igual ao AICONTACT: trava de cabeca, plano B cobre em warp/geometric).",
+ "correcoes_metodologicas": {
+  "baseline_v11_inflado_pular1": {
+   "achado": "A deteccao-base da v1.1 (v03 37,3%, v07 65,7%) NAO e a taxa direta por quadro: o harness (_rodar_ab, testar_v10.py:612) roda com pular=1 — cada deteccao real cobre 2 quadros na contagem, porque o harness conta o reuso como 'fresco' (testar_teste02.py:310-318, 387).",
+   "verificacao": "Harness processar_video no .venv pinado (200 quadros): v03 pular=0 -> 8,0% (igual a base VIDEO da v1.2), pular=1 -> 31,0%; v07 pular=0 -> 28,5% (igual a base VIDEO da v1.2), pular=1 -> 67,0% (~os 37,3%/65,7% da v1.1; a diferenca residual e 200 vs 300 quadros e variacao do tracker entre corridas). Quadros 201-300 nao explicam: v03 0%, v07 29% de deteccao direta neles.",
+   "taxa_direta_por_quadro": {
+    "v01_videoconferencia.mp4": {
+     "imagem": 0.0,
+     "video": 0.0
+    },
+    "v03_fone_tela.mp4": {
+     "imagem": 11.5,
+     "video": 8.0
+    },
+    "v07_lado_oculos.mp4": {
+     "imagem": 38.0,
+     "video": 28.5
+    },
+    "v02_olhando_tela.mp4": {
+     "imagem": 100.0,
+     "video": 100.0
+    }
+   },
+   "nota": "Taxa direta IDENTICA no mediapipe 0.10.32 (.venv pinado) e 1.3.0 (venv teste_video) — nao ha regressao de versao; a diferenca para a v1.1 e so o pular=1 do harness."
+  },
+  "braco_video_subconta_no_recorte": {
+   "achado": "O braco VIDEO (Rosto compartilhado) SUBCONTA landmarks no recorte: o tracker carrega estado entre recortes de geometria diferente (margem/detector trocam a cada chamada). Prova: no controle v02 (rosto frontal, 100% em tudo), margem 2,0 VIDEO cai para 1,0% (task_full) e 24,0% (task_curto) enquanto o braco IMAGE da 100%. No v03, curto 1,5: IMAGE 38,5% vs VIDEO 21,5%.",
+   "consequencia": "O braco IMAGE (detect() novo por recorte, sem tracking, sem timestamp) e a medida direta e vale como primaria; o braco VIDEO existe so para comparar com a v1.1. Os numeros da v1.1 para o recorte (0-22%) ja eram uma subcontagem — a medida direta do curto e 25,0/38,5/5,5% (v03) e 0,5/5,5/14,0% (v07) — mas mesmo assim nao resolve o perfil."
+  }
+ },
+ "quadros_checagem": {
+  "pasta": "quadros_v12/perfil/",
+  "v07_lado_oculos_q050.png": "Rosto de perfil nitido (~90 graus, oculos): so a caixa azul (task_curto); full-range (verde/magenta) nao acha nada — a prova visual do 0%.",
+  "v03_fone_tela_q000.png": "As 3 caixas presentes e quase coincidentes (verde task_full, magenta litert_full, azul task_curto deslocada a direita) — o decodificador na mao reproduz a task; a caixa curto enquadra o rosto melhor para o landmarker."
+ }
+}

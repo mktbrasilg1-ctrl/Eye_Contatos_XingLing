@@ -1,0 +1,86 @@
+{
+  "D_olhar1.0_teto0.50/v02_olhando_tela.mp4": [
+    {
+      "quadro": 181,
+      "desloc_rel": 0.115
+    },
+    {
+      "quadro": 182,
+      "desloc_rel": 0.115
+    },
+    {
+      "quadro": 179,
+      "desloc_rel": 0.114
+    }
+  ],
+  "D_olhar1.0_teto0.50/v05_oculos_tela.mp4": [
+    {
+      "quadro": 121,
+      "desloc_rel": 0.472
+    },
+    {
+      "quadro": 122,
+      "desloc_rel": 0.472
+    },
+    {
+      "quadro": 123,
+      "desloc_rel": 0.467
+    }
+  ],
+  "E_olhar1.5_teto0.50/v02_olhando_tela.mp4": [
+    {
+      "quadro": 181,
+      "desloc_rel": 0.164
+    },
+    {
+      "quadro": 182,
+      "desloc_rel": 0.164
+    },
+    {
+      "quadro": 179,
+      "desloc_rel": 0.163
+    }
+  ],
+  "E_olhar1.5_teto0.50/v05_oculos_tela.mp4": [
+    {
+      "quadro": 189,
+      "desloc_rel": 0.485
+    },
+    {
+      "quadro": 190,
+      "desloc_rel": 0.483
+    },
+    {
+      "quadro": 187,
+      "desloc_rel": 0.48
+    }
+  ],
+  "F_olhar2.0_teto0.70/v02_olhando_tela.mp4": [
+    {
+      "quadro": 181,
+      "desloc_rel": 0.219
+    },
+    {
+      "quadro": 182,
+      "desloc_rel": 0.219
+    },
+    {
+      "quadro": 179,
+      "desloc_rel": 0.217
+    }
+  ],
+  "F_olhar2.0_teto0.70/v05_oculos_tela.mp4": [
+    {
+      "quadro": 189,
+      "desloc_rel": 0.515
+    },
+    {
+      "quadro": 190,
+      "desloc_rel": 0.512
+    },
+    {
+      "quadro": 187,
+      "desloc_rel": 0.507
+    }
+  ]
+}

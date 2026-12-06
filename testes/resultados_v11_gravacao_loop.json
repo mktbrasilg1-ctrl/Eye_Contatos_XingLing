@@ -1,0 +1,42 @@
+[
+  {
+    "tamanho": "640",
+    "quadros": 120,
+    "ms_total": {
+      "n": 120,
+      "media": 16.678,
+      "p90": 37.144,
+      "max": 83.501
+    },
+    "ms_gravar": {
+      "n": 120,
+      "media": 0.133,
+      "p90": 0.151,
+      "max": 2.035
+    },
+    "descartados": 0,
+    "escritos": 120,
+    "arquivo_bytes": 1846608,
+    "arquivo_quadros": 120
+  },
+  {
+    "tamanho": "1920",
+    "quadros": 120,
+    "ms_total": {
+      "n": 120,
+      "media": 30.149,
+      "p90": 72.786,
+      "max": 87.004
+    },
+    "ms_gravar": {
+      "n": 120,
+      "media": 5.617,
+      "p90": 8.807,
+      "max": 58.053
+    },
+    "descartados": 0,
+    "escritos": 120,
+    "arquivo_bytes": 4865447,
+    "arquivo_quadros": 120
+  }
+]

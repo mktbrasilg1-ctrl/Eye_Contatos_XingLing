@@ -1,0 +1,182 @@
+{
+  "versao": "1.2",
+  "testes": [
+    {
+      "teste": "brilho_iris padrao 0,5",
+      "passou": true,
+      "detalhe": "=0.5"
+    },
+    {
+      "teste": "brilho_pupila padrao 0,5",
+      "passou": true,
+      "detalhe": "=0.5"
+    },
+    {
+      "teste": "brilho_esclera padrao 1,0",
+      "passou": true,
+      "detalhe": "=1.0"
+    },
+    {
+      "teste": "lente padrao marrom",
+      "passou": true,
+      "detalhe": "=marrom"
+    },
+    {
+      "teste": "lente marrom = 1",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "formula simples (azul puro -> 0,333)",
+      "passou": true,
+      "detalhe": "luz_media=0.3333333432674408"
+    },
+    {
+      "teste": "aviso liga com luz 0,333 < 0,5",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "reavalia 1x/s (4 avaliacoes ate 3 s)",
+      "passou": true,
+      "detalhe": "avaliacoes=4"
+    },
+    {
+      "teste": "para de avaliar depois dos 5 s",
+      "passou": true,
+      "detalhe": "avaliacoes=4"
+    },
+    {
+      "teste": "estado sem 'pouca luz' depois dos 5 s",
+      "passou": true,
+      "detalhe": "estado='corrigindo  70% [overlay]'"
+    },
+    {
+      "teste": "quadro claro nao avisa",
+      "passou": true,
+      "detalhe": "luz_media=0.7843138575553894"
+    },
+    {
+      "teste": "cabeca reta: rolagem ~0",
+      "passou": true,
+      "detalhe": "rolagem=0.00"
+    },
+    {
+      "teste": "cabeca reta: compensacao zerada (vezes_cabeca_reta>0)",
+      "passou": true,
+      "detalhe": "vezes=26"
+    },
+    {
+      "teste": "cabeca reta: desloc y ~0",
+      "passou": true,
+      "detalhe": "soma_dy=0.000"
+    },
+    {
+      "teste": "cabeca inclinada: rolagem ~15",
+      "passou": true,
+      "detalhe": "rolagem=-15.00"
+    },
+    {
+      "teste": "cabeca inclinada: compensacao age (desloc x > 0)",
+      "passou": true,
+      "detalhe": "soma_dx=97.50"
+    },
+    {
+      "teste": "regra desligada: cabeca reta compensa (dy != 0)",
+      "passou": true,
+      "detalhe": "soma_dy=58.500"
+    },
+    {
+      "teste": "delineador+sombra mudam o olho (diff sobe)",
+      "passou": true,
+      "detalhe": "base=27.07 com=27.66"
+    },
+    {
+      "teste": "delineador sozinho muda o olho",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "sombra sozinha muda o olho",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "X = tela dividida",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "A = brilho auto",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "S = janela de configuracoes",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "Esc fecha (27 no break)",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "K = apagar calibracao (X mudou de funcao)",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "JanelaControle.mostrar existe",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "alta = 2560x1440",
+      "passou": true,
+      "detalhe": "=2560x1440"
+    },
+    {
+      "teste": "alta = 3,69 MP (nao 4)",
+      "passou": true,
+      "detalhe": "=3.69 MP"
+    },
+    {
+      "teste": "rotulo da janela diz 3,7 MP",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "rotulo 4 MP nao existe mais",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "gravador 1920 inicia",
+      "passou": true,
+      "detalhe": ""
+    },
+    {
+      "teste": "final existe",
+      "passou": true,
+      "detalhe": "final=/tmp/grav1920_qfmzw0z9/2026-12-05-10-03-07-ZHIK2.mp4"
+    },
+    {
+      "teste": "video final 1920x990",
+      "passou": true,
+      "detalhe": "=1920x990"
+    },
+    {
+      "teste": "ms_gravar medio < 33 ms (orcamento do quadro)",
+      "passou": true,
+      "detalhe": "=7.87 ms"
+    },
+    {
+      "teste": "mostrar/ciclar/desligar sem janela nao quebra",
+      "passou": true,
+      "detalhe": ""
+    }
+  ],
+  "passando": 35,
+  "total": 35
+}

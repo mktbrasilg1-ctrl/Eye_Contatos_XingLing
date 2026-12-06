@@ -1,0 +1,188 @@
+{
+  "confianca": [
+    {
+      "confianca": 0.5,
+      "video": "v01_videoconferencia.mp4",
+      "deteccao_pct": 0.0,
+      "ms_media": 9.7
+    },
+    {
+      "confianca": 0.5,
+      "video": "v02_olhando_tela.mp4",
+      "deteccao_pct": 100.0,
+      "ms_media": 11.92
+    },
+    {
+      "confianca": 0.5,
+      "video": "v03_fone_tela.mp4",
+      "deteccao_pct": 5.3,
+      "ms_media": 11.88
+    },
+    {
+      "confianca": 0.5,
+      "video": "v04_telefone_tela.mp4",
+      "deteccao_pct": 100.0,
+      "ms_media": 11.95
+    },
+    {
+      "confianca": 0.5,
+      "video": "v05_oculos_tela.mp4",
+      "deteccao_pct": 91.7,
+      "ms_media": 11.54
+    },
+    {
+      "confianca": 0.5,
+      "video": "v06_oculos_luz_fraca.mp4",
+      "deteccao_pct": 99.0,
+      "ms_media": 12.51
+    },
+    {
+      "confianca": 0.5,
+      "video": "v07_lado_oculos.mp4",
+      "deteccao_pct": 26.0,
+      "ms_media": 11.01
+    },
+    {
+      "confianca": 0.3,
+      "video": "v01_videoconferencia.mp4",
+      "deteccao_pct": 0.0,
+      "ms_media": 11.82
+    },
+    {
+      "confianca": 0.3,
+      "video": "v02_olhando_tela.mp4",
+      "deteccao_pct": 100.0,
+      "ms_media": 11.95
+    },
+    {
+      "confianca": 0.3,
+      "video": "v03_fone_tela.mp4",
+      "deteccao_pct": 3.0,
+      "ms_media": 12.0
+    },
+    {
+      "confianca": 0.3,
+      "video": "v04_telefone_tela.mp4",
+      "deteccao_pct": 100.0,
+      "ms_media": 12.07
+    },
+    {
+      "confianca": 0.3,
+      "video": "v05_oculos_tela.mp4",
+      "deteccao_pct": 92.0,
+      "ms_media": 11.77
+    },
+    {
+      "confianca": 0.3,
+      "video": "v06_oculos_luz_fraca.mp4",
+      "deteccao_pct": 98.7,
+      "ms_media": 12.23
+    },
+    {
+      "confianca": 0.3,
+      "video": "v07_lado_oculos.mp4",
+      "deteccao_pct": 22.0,
+      "ms_media": 12.1
+    },
+    {
+      "confianca": 0.2,
+      "video": "v01_videoconferencia.mp4",
+      "deteccao_pct": 0.0,
+      "ms_media": 11.97
+    },
+    {
+      "confianca": 0.2,
+      "video": "v02_olhando_tela.mp4",
+      "deteccao_pct": 100.0,
+      "ms_media": 12.17
+    },
+    {
+      "confianca": 0.2,
+      "video": "v03_fone_tela.mp4",
+      "deteccao_pct": 2.0,
+      "ms_media": 12.19
+    },
+    {
+      "confianca": 0.2,
+      "video": "v04_telefone_tela.mp4",
+      "deteccao_pct": 100.0,
+      "ms_media": 12.06
+    },
+    {
+      "confianca": 0.2,
+      "video": "v05_oculos_tela.mp4",
+      "deteccao_pct": 91.7,
+      "ms_media": 11.72
+    },
+    {
+      "confianca": 0.2,
+      "video": "v06_oculos_luz_fraca.mp4",
+      "deteccao_pct": 98.7,
+      "ms_media": 12.14
+    },
+    {
+      "confianca": 0.2,
+      "video": "v07_lado_oculos.mp4",
+      "deteccao_pct": 20.0,
+      "ms_media": 12.25
+    }
+  ],
+  "dois_passos": [
+    {
+      "video": "v01_videoconferencia.mp4",
+      "deteccao_passo1_pct": 0.0,
+      "deteccao_passo2_pct": 0.0,
+      "ms_passo1_media": 9.99,
+      "ms_passo2_media": 0.0,
+      "ms_total_media": 9.99
+    },
+    {
+      "video": "v02_olhando_tela.mp4",
+      "deteccao_passo1_pct": 100.0,
+      "deteccao_passo2_pct": 100.0,
+      "ms_passo1_media": 12.27,
+      "ms_passo2_media": 12.14,
+      "ms_total_media": 24.41
+    },
+    {
+      "video": "v03_fone_tela.mp4",
+      "deteccao_passo1_pct": 0.7,
+      "deteccao_passo2_pct": 0.3,
+      "ms_passo1_media": 11.85,
+      "ms_passo2_media": 12.19,
+      "ms_total_media": 24.04
+    },
+    {
+      "video": "v04_telefone_tela.mp4",
+      "deteccao_passo1_pct": 100.0,
+      "deteccao_passo2_pct": 100.0,
+      "ms_passo1_media": 12.28,
+      "ms_passo2_media": 12.05,
+      "ms_total_media": 24.32
+    },
+    {
+      "video": "v05_oculos_tela.mp4",
+      "deteccao_passo1_pct": 89.3,
+      "deteccao_passo2_pct": 89.3,
+      "ms_passo1_media": 11.96,
+      "ms_passo2_media": 11.87,
+      "ms_total_media": 23.83
+    },
+    {
+      "video": "v06_oculos_luz_fraca.mp4",
+      "deteccao_passo1_pct": 99.0,
+      "deteccao_passo2_pct": 90.3,
+      "ms_passo1_media": 12.8,
+      "ms_passo2_media": 12.63,
+      "ms_total_media": 25.43
+    },
+    {
+      "video": "v07_lado_oculos.mp4",
+      "deteccao_passo1_pct": 23.3,
+      "deteccao_passo2_pct": 0.3,
+      "ms_passo1_media": 11.47,
+      "ms_passo2_media": 3.52,
+      "ms_total_media": 15.0
+    }
+  ]
+}

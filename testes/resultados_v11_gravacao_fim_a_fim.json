@@ -1,0 +1,78 @@
+[
+  {
+    "com_janela": false,
+    "gravacao_1920": false,
+    "quadros_mostrados": 277,
+    "tempo_parede_s": 11.6,
+    "regime_apos_30": {
+      "n": 246,
+      "media": 24.739,
+      "p90": 49.973,
+      "max": 60.358
+    },
+    "gravacoes_novas": [
+      {
+        "arquivo": "2026-12-05-09-07-09-IF2KJ.mp4",
+        "bytes": 5915074,
+        "quadros": 275
+      }
+    ]
+  },
+  {
+    "com_janela": true,
+    "gravacao_1920": false,
+    "quadros_mostrados": 277,
+    "tempo_parede_s": 11.3,
+    "regime_apos_30": {
+      "n": 246,
+      "media": 26.084,
+      "p90": 52.877,
+      "max": 77.82
+    },
+    "gravacoes_novas": [
+      {
+        "arquivo": "2026-12-05-09-07-20-TRES7.mp4",
+        "bytes": 5905727,
+        "quadros": 275
+      }
+    ]
+  },
+  {
+    "com_janela": false,
+    "gravacao_1920": true,
+    "quadros_mostrados": 277,
+    "tempo_parede_s": 15.0,
+    "regime_apos_30": {
+      "n": 246,
+      "media": 39.544,
+      "p90": 75.151,
+      "max": 102.259
+    },
+    "gravacoes_novas": [
+      {
+        "arquivo": "2026-12-05-09-07-35-966L8.mp4",
+        "bytes": 12401444,
+        "quadros": 275
+      }
+    ]
+  },
+  {
+    "com_janela": true,
+    "gravacao_1920": true,
+    "quadros_mostrados": 277,
+    "tempo_parede_s": 15.2,
+    "regime_apos_30": {
+      "n": 246,
+      "media": 41.041,
+      "p90": 77.617,
+      "max": 86.099
+    },
+    "gravacoes_novas": [
+      {
+        "arquivo": "2026-12-05-09-07-50-XIVWT.mp4",
+        "bytes": 12398929,
+        "quadros": 275
+      }
+    ]
+  }
+]

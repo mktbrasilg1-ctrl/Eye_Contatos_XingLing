@@ -1,0 +1,39 @@
+{
+  "versao": "1.2",
+  "video": "v04_telefone_tela.mp4",
+  "max_quadros": 300,
+  "pular": 1,
+  "passadas": [
+    {
+      "com_janela": true,
+      "janela": "unica",
+      "quadros_mostrados": 276,
+      "tempo_parede_s": 8.9,
+      "todos": {
+        "n": 275,
+        "media_ms": 18.66,
+        "p50_ms": 17.9,
+        "p90_ms": 38.68,
+        "max_ms": 66.61
+      },
+      "regime_apos_30": {
+        "n": 245,
+        "media_ms": 18.74,
+        "p50_ms": 17.97,
+        "p90_ms": 38.24,
+        "max_ms": 66.61
+      },
+      "conversao_previa_ms": {
+        "n": 100,
+        "media_ms": 1.84,
+        "p50_ms": 0.97,
+        "p90_ms": 2.85,
+        "max_ms": 31.24
+      },
+      "conversao_metodo": "pillow",
+      "previa_intervalo_ms": 33,
+      "previa_largura": 480
+    }
+  ],
+  "custo_janela_unica_ms_media": null
+}

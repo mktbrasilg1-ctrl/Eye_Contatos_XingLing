@@ -1,0 +1,56 @@
+{
+  "pyvirtualcam": "0.15.0",
+  "backends_neste_linux": [
+    "v4l2loopback"
+  ],
+  "abrir": {
+    "auto": {
+      "ok": false,
+      "esperado_linux": false
+    },
+    "obs": {
+      "ok": false,
+      "esperado_linux": false
+    },
+    "unitycapture": {
+      "ok": false,
+      "esperado_linux": false
+    }
+  },
+  "unitycapture_verificacao": {
+    "repo": "https://github.com/schellingb/UnityCapture",
+    "commit_head": "3ed54c325e0ad71afcf4f246c07e5e17b3d7f2d2",
+    "verificado_em": "2026-12-05 (leitura do fonte, sem compilar)",
+    "licenca_filtro": "MIT — cabecalho de Source/UnityCaptureFilter.cpp (Copyright 2018 Bernhard Schelling; baseado no UnityCam 2016 MHD Yamen Saraiji)",
+    "licenca_plugin": "zlib — cabecalho de Source/UnityCapturePlugin.cpp",
+    "clsid_original_64": "{5c2cd55c-92ad-4999-8666-912bd3e70010}",
+    "clsid_original_props_64": "{5c2cd55c-92ad-4999-8666-912bd3e70011}",
+    "clsid_original_32": "{5c2cd55c-92ad-4999-8666-912bd3e70020}",
+    "nome_original": "Unity Video Capture",
+    "memoria_compartilhada": [
+      "UnityCapture_Mutx0",
+      "UnityCapture_Want0",
+      "UnityCapture_Sent0",
+      "UnityCapture_Data0"
+    ],
+    "memoria_compartilhada_observacao": "Os nomes SAO o protocolo: o backend unitycapture do pyvirtualcam abre esses objetos pelo nome. Trocar o nome quebraria a compatibilidade — o patch so muda CLSID e nome amigavel (correcao a PESQUISA_CAMERA_VIRTUAL.md §5).",
+    "resolucoes_do_filtro": [
+      "1920x1080",
+      "1280x720",
+      "960x540",
+      "640x360",
+      "480x270",
+      "256x144",
+      "2560x1440",
+      "3840x2160",
+      "1440x1080",
+      "960x720"
+    ],
+    "clsid_nosso_64": "{41538128-EE05-4B37-92FE-039C222837EE}",
+    "clsid_nosso_props_64": "{7D748EA2-FD0B-4AF9-84C3-E04655F0BA4B}",
+    "clsid_nosso_32": "{820EF618-58F2-438C-B3E0-F803311EBCB8}",
+    "clsid_nosso_props_32": "{52DC2DEC-AE6D-412C-AD14-EE5ADB2118B5}",
+    "nome_nosso": "Contato Visual Virtual Camera",
+    "padrao_programa": "auto (OBS + pyvirtualcam; a camera propria so depois do teste ao vivo E7)"
+  }
+}

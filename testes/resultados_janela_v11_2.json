@@ -1,0 +1,47 @@
+{
+  "versao": "1.1",
+  "video": "v04_telefone_tela.mp4",
+  "max_quadros": 300,
+  "pular": 1,
+  "passadas": [
+    {
+      "com_janela": false,
+      "quadros_mostrados": 277,
+      "tempo_parede_s": 9.4,
+      "todos": {
+        "n": 276,
+        "media_ms": 28.19,
+        "p50_ms": 20.27,
+        "p90_ms": 31.18,
+        "max_ms": 2612.96
+      },
+      "regime_apos_30": {
+        "n": 246,
+        "media_ms": 18.98,
+        "p50_ms": 20.27,
+        "p90_ms": 31.89,
+        "max_ms": 51.86
+      }
+    },
+    {
+      "com_janela": true,
+      "quadros_mostrados": 277,
+      "tempo_parede_s": 8.9,
+      "todos": {
+        "n": 276,
+        "media_ms": 28.33,
+        "p50_ms": 20.66,
+        "p90_ms": 31.19,
+        "max_ms": 2576.71
+      },
+      "regime_apos_30": {
+        "n": 246,
+        "media_ms": 19.04,
+        "p50_ms": 20.59,
+        "p90_ms": 30.17,
+        "max_ms": 49.89
+      }
+    }
+  ],
+  "custo_janela_ms_media": 0.06
+}

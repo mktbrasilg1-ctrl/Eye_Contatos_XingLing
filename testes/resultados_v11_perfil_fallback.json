@@ -1,0 +1,69 @@
+{
+  "metodo": "RostoPerfil: base (bundle) -> se falhar, BlazeFace curto + recorte com margem -> landmarker no recorte (landmarks mapeados de volta)",
+  "margem_1.2": {
+    "v01_videoconferencia.mp4": {
+      "deteccao_harness_pct": 0.0,
+      "overlay_corrigindo_pct": 0.0,
+      "fallback_tentativas": 179,
+      "fallback_ok": 0
+    },
+    "v03_fone_tela.mp4": {
+      "deteccao_harness_pct": 39.0,
+      "overlay_corrigindo_pct": 0.0,
+      "fallback_tentativas": 314,
+      "fallback_ok": 13
+    },
+    "v07_lado_oculos.mp4": {
+      "deteccao_harness_pct": 67.0,
+      "overlay_corrigindo_pct": 0.0,
+      "fallback_tentativas": 360,
+      "fallback_ok": 13
+    },
+    "v02_olhando_tela.mp4": {
+      "deteccao_harness_pct": 100.0,
+      "overlay_corrigindo_pct": 100.0,
+      "fallback_tentativas": 360,
+      "fallback_ok": 13
+    }
+  },
+  "margem_2.0": {
+    "v01_videoconferencia.mp4": {
+      "deteccao_harness_pct": 41.0,
+      "overlay_corrigindo_pct": 100.0,
+      "fallback_tentativas": 101,
+      "fallback_ok": 1,
+      "nota": "41% e reuso de landmarks velhos (harness conta reuso <0,25 s como deteccao) de 1 unico acerto do fallback — nao e deteccao real"
+    },
+    "v03_fone_tela.mp4": {
+      "deteccao_harness_pct": 33.5,
+      "overlay_corrigindo_pct": 0.0,
+      "fallback_tentativas": 239,
+      "fallback_ok": 6
+    },
+    "v07_lado_oculos.mp4": {
+      "deteccao_harness_pct": 70.5,
+      "overlay_corrigindo_pct": 0.0,
+      "fallback_tentativas": 285,
+      "fallback_ok": 13
+    },
+    "v02_olhando_tela.mp4": {
+      "deteccao_harness_pct": 100.0,
+      "overlay_corrigindo_pct": 100.0,
+      "fallback_tentativas": 285,
+      "fallback_ok": 13
+    }
+  },
+  "checagem_direta_v01_margem_2.0": {
+    "base_ok": 0,
+    "frames": 200,
+    "fallback_tentativas": 179,
+    "fallback_ok": 1
+  },
+  "base_v1.0_para_comparar": {
+    "v01": 0.0,
+    "v03": 37.3,
+    "v07": 65.7,
+    "v02": 100.0
+  },
+  "veredito": "REJEITADO: o fallback recupera 0-6,5% dos quadros de perfil e nao move a deteccao; o gargalo e o landmarker (FaceMesh), nao o detector (o BlazeFace curto acha a caixa em 89,5-100% dos quadros de perfil, mas o landmarker no recorte devolve landmarks em 0-22%)"
+}

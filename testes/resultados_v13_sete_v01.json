@@ -1,0 +1,172 @@
+{
+  "cenario": "sete",
+  "video": "v01_videoconferencia.mp4",
+  "segmentos": [
+    {
+      "modo_pedido": "warp",
+      "quadros": 122,
+      "stats": {
+        "n": 122,
+        "por_modo": {
+          "warp": {
+            "n": 122,
+            "com_rosto": 0,
+            "corrigindo_pct": 0.0,
+            "forca_media": 0.0,
+            "forca_max": 0.0,
+            "estados": {
+              "sem rosto": 122
+            },
+            "fora_centro_pct": 0.0,
+            "dist_centro_media": 0.0,
+            "vezes_contorno_fim": 0,
+            "vezes_plano_b_fim": 0,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": null,
+            "luz_media": null
+          }
+        }
+      },
+      "intervalos_previa": {
+        "n": 120,
+        "media_ms": 14.5,
+        "p50_ms": 13.88,
+        "p90_ms": 20.11,
+        "max_ms": 33.84
+      },
+      "fotos": {
+        "previa": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v01-warp_previa.png",
+        "janela": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v01-warp_janela.png"
+      }
+    },
+    {
+      "modo_pedido": "geometric",
+      "quadros": 124,
+      "stats": {
+        "n": 124,
+        "por_modo": {
+          "warp": {
+            "n": 1,
+            "com_rosto": 0,
+            "corrigindo_pct": 0.0,
+            "forca_media": 0.0,
+            "forca_max": 0.0,
+            "estados": {
+              "sem rosto": 1
+            },
+            "fora_centro_pct": 0.0,
+            "dist_centro_media": 0.0,
+            "vezes_contorno_fim": 0,
+            "vezes_plano_b_fim": 0,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": null,
+            "luz_media": null
+          },
+          "geometric": {
+            "n": 123,
+            "com_rosto": 0,
+            "corrigindo_pct": 0.0,
+            "forca_media": 0.0,
+            "forca_max": 0.0,
+            "estados": {
+              "sem rosto": 123
+            },
+            "fora_centro_pct": 0.0,
+            "dist_centro_media": 0.0,
+            "vezes_contorno_fim": 0,
+            "vezes_plano_b_fim": 0,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": null,
+            "luz_media": null
+          }
+        }
+      },
+      "intervalos_previa": {
+        "n": 122,
+        "media_ms": 12.26,
+        "p50_ms": 13.12,
+        "p90_ms": 20.16,
+        "max_ms": 62.28
+      },
+      "fotos": {
+        "previa": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v01-geometric_previa.png",
+        "janela": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v01-geometric_janela.png"
+      }
+    },
+    {
+      "modo_pedido": "overlay",
+      "quadros": 120,
+      "stats": {
+        "n": 120,
+        "por_modo": {
+          "geometric": {
+            "n": 1,
+            "com_rosto": 0,
+            "corrigindo_pct": 0.0,
+            "forca_media": 0.0,
+            "forca_max": 0.0,
+            "estados": {
+              "sem rosto": 1
+            },
+            "fora_centro_pct": 0.0,
+            "dist_centro_media": 0.0,
+            "vezes_contorno_fim": 0,
+            "vezes_plano_b_fim": 0,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": null,
+            "luz_media": null
+          },
+          "overlay": {
+            "n": 119,
+            "com_rosto": 0,
+            "corrigindo_pct": 0.0,
+            "forca_media": 0.0,
+            "forca_max": 0.0,
+            "estados": {
+              "sem rosto": 119
+            },
+            "fora_centro_pct": 0.0,
+            "dist_centro_media": 0.0,
+            "vezes_contorno_fim": 0,
+            "vezes_plano_b_fim": 0,
+            "vezes_expandir_fim": [
+              0,
+              0
+            ],
+            "aviso_luz_baixa": null,
+            "luz_media": null
+          }
+        }
+      },
+      "intervalos_previa": {
+        "n": 118,
+        "media_ms": 13.35,
+        "p50_ms": 13.92,
+        "p90_ms": 21.89,
+        "max_ms": 47.61
+      },
+      "fotos": {
+        "previa": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v01-overlay_previa.png",
+        "janela": "/home/hatch/workspace/prototipo-teste/teste-02/quadros_v13/sete-v01-overlay_janela.png"
+      }
+    }
+  ],
+  "loop_voltas_detectadas": 0,
+  "pos_max": 459.0,
+  "encerrou": true,
+  "stdout": "2026-12-05 18:16:51,523 INFO Contato Visual 1.2 | camera=0 640x480 threads=1 pular=1 fonte=arquivo\n2026-12-05 18:16:51,714 INFO fonte arquivo aberta: /home/hatch/workspace/repos/Nvidia_Broadcast_XingLing/projeto-contato-visual/teste_video/videos/v01_videoconferencia.mp4\nTeclas (clique na janela antes): C calibrar | G liga/desliga | V modo warp/geometric/overlay/desligado | H reflexo | O oclusao | A/B brilho auto | T temporizar contato | +/- forca | L alcance | M meu modelo | R gravar/parar | K apagar calibracao | I cor da iris | X/D tela dividida | S configuracoes (janela) | E estado do contato (Semi/Full/No) | N contorno do rosto | Q sair (Esc tambem sai)\n",
+  "erro_main": null,
+  "quando": "2026-12-05 18:17:00"
+}
