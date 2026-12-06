@@ -1,0 +1,56 @@
+# Contato Visual — transfusion of the Python v1.2 program into Rust (Phase 2).
+# Behaviour reference: teste-02/programa/contato_visual.py VERSAO 1.2
+# (READ ONLY — never edit the Python). Spec: teste-02/indicadores/
+# AUDITORIA_PARIDADE_V2.md (72 parameters), RELATORIO_TESTE13.md + BURACOS_V12.md
+# (18 holes B1-B18 to resolve here), LAYOUT_AICONTACT.md; teste-03/
+# RUST_AVALIACAO.md, INSTRUCOES_MIGRACAO_RUST.md, PLANO_DESENVOLVIMENTO.md.
+#
+# ORDER (Silvio, 2026-12-05 ~16:28 and ~16:41): transfusion complete FIRST,
+# verification second, COMPILE/TEST ONLY AT THE END. Do NOT run cargo build /
+# cargo check / cargo test while writing the modules. One heavy build at a
+# time, CARGO_BUILD_JOBS=1, RAM gate >= 500 MB for heavy builds.
+#
+# Dependencies are the ones proven in Phase 1 (poc/) plus the ones the
+# evaluation (RUST_AVALIACAO.md) recommends. Versions are PINNED where the
+# evaluation pins them.
+
+[package]
+name = "contato_visual"
+version = "1.2.0"
+edition = "2021"
+description = "Contato visual ao vivo, CPU, <33 ms/quadro — transfusion Rust do programa Python v1.2 (base AICONTACT, sem pagamento)"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+# Detection — PROVEN in Phase 1 (478 landmarks, 0.000 px vs Python).
+mediapipe = "=0.1.0"
+# Warp (warp.onnx) — PROVEN in Phase 1 (ort load-dynamic; the default
+# ort-sys binary download is BLOCKED on this server, cdn.pyke.io 403).
+# ORT_DYLIB_PATH must point to ~/.cache/rust-avaliacao/wheel/onnxruntime/capi/libonnxruntime.so.1.32.0
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["load-dynamic", "ndarray", "std", "api-31"] }
+ndarray = "=0.17"
+# Webcam capture (evaluation §2: nokhwa 0.10.11, MediaFoundation on Windows).
+# Feature `input-native` REQUIRED (found by front W, 2026-12-05): the
+# crate's default features are ONLY `decoding` — without `input-native`,
+# `Camera::new` always fails with `UnsupportedOperationError` on any
+# platform. `output-threaded` NOT enabled (coordinator decision): the
+# camera lives on the thread that opened it (the main loop); the detector
+# is called from ONE thread only (B1) — see `deteccao.rs` and the M front.
+nokhwa = { version = "0.10.11", features = ["input-native"] }
+# Interface — single window (evaluation §4: egui 0.38.0 primary, slint second).
+egui = "0.38.0"
+eframe = "0.38.0"
+# Virtual camera (evaluation §3: virtualcam 1.0.0 — LICENSE AGPL-3.0.
+# DECISION PENDING from Silvio; see CAMERA_VIRTUAL_LICENCA.md. Do NOT
+# decide the license alone.)
+virtualcam = "1.0.0"
+# Config file (JSON, same format as the Python config.json).
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# SIGINT handler (Fase 3, frente M3): `libc::signal`, sem crate novo
+# de sinais — o `libc` 0.2.191 já está no Cargo.lock (dependência
+# transitória) e na cache do registo; só passa a direto aqui.
+libc = "0.2"
+
+[profile.release]
+opt-level = 2
