@@ -1,0 +1,33 @@
+# Prova de conceito — Fase 1 da migração Rust (teste-03/poc)
+#
+# Rota primária da avaliação (RUST_AVALIACAO.md §1.1): crate `mediapipe`
+# 0.1.0 FIXADA (Tasks C API, MediaPipe 0.10.35, mesmo bundle
+# face_landmarker.task, mesmos 478 landmarks). Se ela falhar, os fallbacks
+# são `ort` e `tract`, NESTA ordem — ver RELATORIO_PREPARACAO_FASE1.md.
+#
+# O `ort` entra aqui já com `load-dynamic` (e SEM `download-binaries`):
+# o download padrão de binários do ort-sys está BLOQUEADO neste servidor
+# (cdn.pyke.io responde 403, verificado na avaliação §6.1). Com
+# `load-dynamic`, a lib é carregada em tempo de execução a partir de
+# ORT_DYLIB_PATH — apontar para a lib do wheel oficial PyPI já extraída
+# em ~/.cache/rust-avaliacao/wheel/onnxruntime/capi/libonnxruntime.so.1.32.0
+# (34.824.680 B, onnxruntime 1.32.0). O contorno load-dynamic NÃO está
+# verificado — o build da avaliação foi interrompido antes de retomá-lo.
+#
+# Nenhuma dependência de UI, webcam ou câmera virtual nesta prova: a Fase 1
+# mede SÓ o motor (detecção + landmarks) e o warp, nos 7 vídeos de teste.
+# JSON de saída é escrito à mão (std) para manter a árvore de dependências
+# mínima — a compilação aqui é limitada por RAM.
+
+[package]
+name = "poc_fase1"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+mediapipe = "=0.1.0"
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["load-dynamic", "ndarray", "std", "api-31"] }
+ndarray = "=0.17"
+
+[profile.release]
+opt-level = 2

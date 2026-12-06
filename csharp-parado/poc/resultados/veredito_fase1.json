@@ -1,0 +1,94 @@
+{
+  "limites": {
+    "dif_media_px_max": 2.0,
+    "dif_max_px_max": 8.0,
+    "deteccao_pp_max": 2.0,
+    "ms_quadro_python": [
+      7.8,
+      14.0
+    ],
+    "pico_memoria_mb_max": 1024.0
+  },
+  "videos": {
+    "v01_videoconferencia.mp4": {
+      "deteccao_rust_pct": 0.8,
+      "deteccao_python_pct": 0.8,
+      "deteccao_dif_pp": 0.0,
+      "dif_media_px": 0.0,
+      "dif_max_px": 0.0,
+      "quadros_ambos_detectaram": 4,
+      "landmarks": 478,
+      "ms_media": 9.214,
+      "ms_p90": 11.966
+    },
+    "v02_olhando_tela.mp4": {
+      "deteccao_rust_pct": 100.0,
+      "deteccao_python_pct": 100.0,
+      "deteccao_dif_pp": 0.0,
+      "dif_media_px": 0.0,
+      "dif_max_px": 0.0,
+      "quadros_ambos_detectaram": 396,
+      "landmarks": 478,
+      "ms_media": 10.83,
+      "ms_p90": 11.301
+    },
+    "v03_fone_tela.mp4": {
+      "deteccao_rust_pct": 60.04,
+      "deteccao_python_pct": 60.04,
+      "deteccao_dif_pp": 0.0,
+      "dif_media_px": 0.0,
+      "dif_max_px": 0.0,
+      "quadros_ambos_detectaram": 293,
+      "landmarks": 478,
+      "ms_media": 11.096,
+      "ms_p90": 12.78
+    },
+    "v04_telefone_tela.mp4": {
+      "deteccao_rust_pct": 100.0,
+      "deteccao_python_pct": 100.0,
+      "deteccao_dif_pp": 0.0,
+      "dif_media_px": 0.0,
+      "dif_max_px": 0.0,
+      "quadros_ambos_detectaram": 277,
+      "landmarks": 478,
+      "ms_media": 10.538,
+      "ms_p90": 11.722
+    },
+    "v05_oculos_tela.mp4": {
+      "deteccao_rust_pct": 100.0,
+      "deteccao_python_pct": 100.0,
+      "deteccao_dif_pp": 0.0,
+      "dif_media_px": 0.0,
+      "dif_max_px": 0.0,
+      "quadros_ambos_detectaram": 500,
+      "landmarks": 478,
+      "ms_media": 10.148,
+      "ms_p90": 10.853
+    },
+    "v06_oculos_luz_fraca.mp4": {
+      "deteccao_rust_pct": 100.0,
+      "deteccao_python_pct": 100.0,
+      "deteccao_dif_pp": 0.0,
+      "dif_media_px": 0.0,
+      "dif_max_px": 0.0,
+      "quadros_ambos_detectaram": 495,
+      "landmarks": 478,
+      "ms_media": 10.829,
+      "ms_p90": 11.626
+    },
+    "v07_lado_oculos.mp4": {
+      "deteccao_rust_pct": 100.0,
+      "deteccao_python_pct": 100.0,
+      "deteccao_dif_pp": 0.0,
+      "dif_media_px": 0.0,
+      "dif_max_px": 0.0,
+      "quadros_ambos_detectaram": 500,
+      "landmarks": 478,
+      "ms_media": 10.836,
+      "ms_p90": 11.564
+    }
+  },
+  "falhas": [],
+  "pico_memoria_mb": 234.2,
+  "resultado": "PASSA"
+}
