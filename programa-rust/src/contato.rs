@@ -77,6 +77,12 @@ pub mod lm {
     pub const CANTO_DIR_DENTRO: usize = 362;
     pub const PALPEBRA_DIR_CIMA: usize = 386;
     pub const PALPEBRA_DIR_BAIXO: usize = 374;
+    /// Centros da íris (MediaPipe Iris): 468 (esquerdo), 473 (direito).
+    /// Os 4 pontos do contorno seguem por offset +1…+4 (469–472 / 474–477)
+    /// — ver `transplante::iris_pontos` (Path A); o código nunca atribui
+    /// direcção a cada ponto do contorno, só os usa aos pares (D-01 §3(a)).
+    pub const IRIS_ESQ_CENTRO: usize = 468;
+    pub const IRIS_DIR_CENTRO: usize = 473;
     /// Landmarks da métrica DELE do olho aberto (190/133/159).
     pub const OLHO_ABERTO_A: usize = 190;
     pub const OLHO_ABERTO_B: usize = 133;
@@ -458,9 +464,10 @@ pub fn deslocamento_centrado(rolagem: f64, y_iris: f64, altura: u32, cfg: &Confi
 ///
 /// O temporizador (ciclo contato/pausa) só corre no modo overlay — como
 /// no Python, onde o bloco do temporizador só existe com
-/// `modo == "overlay"`. Em warp/geometric o Semi comporta-se como o
+/// `modo == "overlay"` — e no modo transplante (Path A, D-07, que herda
+/// o temporizador). Em warp/geometric o Semi comporta-se como o
 /// Completo (contato sempre); a diferença Semi/Completo só existe no
-/// overlay. O olho aberto NÃO trava a máquina: a piscada é tratada
+/// overlay e no transplante. O olho aberto NÃO trava a máquina: a piscada é tratada
 /// dentro do `Corretor` (fade a zero na hora, alvo a zero por olho),
 /// como no Python; a máquina só precisa dos olhos abertos para
 /// começar a contagem no primeiro rosto.
@@ -531,9 +538,13 @@ impl MaquinaContato {
             self.em_contato = true;
             return true;
         }
-        // Semi: o ciclo só existe no overlay (Python) e só com o
-        // temporizador ligado; fora disso o contato fica sempre ligado.
-        if !(cfg.temporizar_contato && cfg.modo == Modo::Overlay) {
+        // Semi: o ciclo só existe no overlay (Python) e no transplante
+        // (Path A, D-07 — o transplante herda o temporizador do overlay)
+        // e só com o temporizador ligado; fora disso o contato fica
+        // sempre ligado.
+        if !(cfg.temporizar_contato
+            && matches!(cfg.modo, Modo::Overlay | Modo::TransplanteIris))
+        {
             self.em_contato = true;
             self.tempo_fase = 0.0;
             self.limite_fase = sortear_limite(&mut self.rng, cfg, true);

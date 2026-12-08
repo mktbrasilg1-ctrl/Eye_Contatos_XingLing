@@ -55,6 +55,7 @@ use crate::overlay::{
     self, ContextoOverlay, EstadoFade, EstadoPupila, CAIXA_ALT, CAIXA_LARG, FRACAO_CANTOS,
 };
 use crate::tipos::{Modo, Ponto, Quadro, Resolucao};
+use crate::transplante::{desenhar_transplante, EstadoTransplante, ResultadoTransplante};
 use ndarray::{Array2, Array4};
 use ort::session::Session;
 use ort::value::TensorRef;
@@ -1205,6 +1206,14 @@ pub struct Estatisticas {
     pub vezes_claro_auto: u64,
     /// Quantas vezes o overlay em perfil desenhou.
     pub vezes_overlay_perfil: u64,
+    /// Quantas vezes o transplante de íris aplicou (Path A).
+    pub vezes_transplante: u64,
+    /// Quantas vezes o gate do transplante passou o original (G1–G7).
+    pub vezes_transplante_gate: u64,
+    /// Gate do transplante por motivo (índice `MotivoGate::indice`,
+    /// ordem G1, G2, G3, G4, G5-oclusão, G5-reflexo, G7) — para a
+    /// Fase 3 calibrar os limiares por motivo.
+    pub vezes_transplante_gate_motivos: [u64; 7],
     /// Última distância do landmark 195 ao centro, em pixels.
     pub dist_centro: f64,
     /// Última luz média medida (0–1), se já avaliada.
@@ -1321,6 +1330,14 @@ pub struct Corretor {
     vezes_claro_auto: u64,
     /// Quantas vezes o overlay em perfil desenhou.
     vezes_overlay_perfil: u64,
+    /// Quantas vezes o transplante de íris aplicou (Path A).
+    vezes_transplante: u64,
+    /// Gate do transplante por motivo (ver `Estatisticas`).
+    vezes_transplante_gate_motivos: [u64; 7],
+    /// Quantas vezes o gate do transplante passou o original (G1–G7).
+    vezes_transplante_gate: u64,
+    /// Estado One Euro do transplante, por olho (centro + raio).
+    transplante_estado: [EstadoTransplante; 2],
     // --- buffers reutilizados (B4) ---
     /// Entrada do warp [1,3,64,96], RGB 0–1.
     entrada_warp: Array4<f32>,
@@ -1452,6 +1469,10 @@ impl Corretor {
             vezes_cabeca_reta: 0,
             vezes_claro_auto: 0,
             vezes_overlay_perfil: 0,
+            vezes_transplante: 0,
+            vezes_transplante_gate_motivos: [0; 7],
+            vezes_transplante_gate: 0,
+            transplante_estado: [EstadoTransplante::default(); 2],
             entrada_warp: Array4::zeros((1, 3, ALT, LARG)),
             giro_warp: Array2::zeros((1, 2)),
             buf_movido: Array4::zeros((1, 3, ALT, LARG)),
@@ -1503,6 +1524,10 @@ impl Corretor {
         self.trocas_contato = 0;
         self.vezes_plano_b = 0;
         self.vezes_overlay_perfil = 0;
+        self.vezes_transplante = 0;
+        self.vezes_transplante_gate_motivos = [0; 7];
+        self.vezes_transplante_gate = 0;
+        self.transplante_estado = [EstadoTransplante::default(); 2];
         self.fade = [EstadoFade::novo(); 2];
         self.pupila = [EstadoPupila::novo(); 2];
         // O Python repõe também a rolagem, a cabeça reta e os
@@ -1604,6 +1629,13 @@ impl Corretor {
         self.cfg.overlay_perfil = cfg.overlay_perfil;
         self.cfg.claro_auto_luz_fraca = cfg.claro_auto_luz_fraca;
         self.cfg.mensagem_centro = cfg.mensagem_centro;
+        self.cfg.transplante_fonte = cfg.transplante_fonte.clone();
+        self.cfg.transplante_sensibilidade = cfg.transplante_sensibilidade;
+        self.cfg.transplante_one_euro = cfg.transplante_one_euro;
+        self.cfg.transplante_cor_match = cfg.transplante_cor_match;
+        self.cfg.transplante_doador = cfg.transplante_doador;
+        self.cfg.transplante_raio_min_px = cfg.transplante_raio_min_px;
+        self.cfg.transplante_diam_desacordo_max = cfg.transplante_diam_desacordo_max;
     }
 
     /// Recebe o estado da máquina de contato (impedimento M4): o
@@ -1674,6 +1706,9 @@ impl Corretor {
             vezes_cabeca_reta: self.vezes_cabeca_reta,
             vezes_claro_auto: self.vezes_claro_auto,
             vezes_overlay_perfil: self.vezes_overlay_perfil,
+            vezes_transplante: self.vezes_transplante,
+            vezes_transplante_gate_motivos: self.vezes_transplante_gate_motivos,
+            vezes_transplante_gate: self.vezes_transplante_gate,
             dist_centro: self.dist_centro,
             luz_media: self.luz_media,
         }
@@ -1725,6 +1760,7 @@ impl Corretor {
                     Modo::Warp => "warp",
                     Modo::Geometrico => "geometric",
                     Modo::Overlay => "overlay",
+                    Modo::TransplanteIris => "transplante",
                     Modo::Desligado => "desligado",
                 };
                 format!("corrigindo {:3.0}% [{}]", media * 100.0, nome_modo)
@@ -1778,7 +1814,27 @@ impl Corretor {
     ///   os avisos ficam como estavam (o Python já tinha atualizado o
     ///   `rosto_pequeno` no início; aqui o valor só é escrito no fim
     ///   de um quadro completo — ver B10).
+    /// Sem fonte nativa: o transplante amostra do quadro de trabalho
+    /// (fallback D-01); com ela, amostra do nativo
+    /// (`corrigir_com_fonte_nativa`).
     pub fn corrigir(&mut self, quadro: &Quadro, p: Option<&[Ponto]>, tempo: f64) -> Quadro {
+        self.corrigir_com_fonte_nativa(quadro, p, tempo, None)
+    }
+
+    /// O `corrigir` com a fonte nativa opcional (Path A, D-01 opção C):
+    /// `nativo` é o quadro nativo + landmarks nativos, ambos por
+    /// referência (zero-copy — o `bruto` vive no loop do `main.rs` até
+    /// `corrigir` retornar). O transplante extrai o crop do olho em
+    /// coordenadas nativas e amostra a textura daí; a composição é no
+    /// quadro de trabalho. `None` = amostrar do quadro de trabalho
+    /// (o fallback, seleccionado também por `transplante_fonte`).
+    pub fn corrigir_com_fonte_nativa(
+        &mut self,
+        quadro: &Quadro,
+        p: Option<&[Ponto]>,
+        tempo: f64,
+        nativo: Option<(&Quadro, &[Ponto])>,
+    ) -> Quadro {
         self.tempo_atual = tempo;
         // 1. Resolver os pontos: segurar o último rosto por 0,25 s
         // quando o detector o perde por um instante (novidade 0.3.1).
@@ -1966,6 +2022,9 @@ impl Corretor {
             self.filtros[1].filtrar(olhar_sem_filtro[1], dt),
         ];
         let preciso = [-olhar[0], -olhar[1]]; // giro necessário para encarar a câmera
+        // Módulo do olhar em graus (gate G4 do transplante: fora do
+        // cone ~20°–30° desliga-se).
+        let olhar_mag = (olhar[0] * olhar[0] + olhar[1] * olhar[1]).sqrt();
 
         // E6 — curva em S nos limiares de olhar e cabeça.
         let trava_geral = caindo_suave(
@@ -1994,8 +2053,8 @@ impl Corretor {
 
         // v0.6 (A37) — a pupila respira: 0,5–1,2×, passo 0,01 a cada
         // 0,1 s, limites sorteados a cada ciclo (min 0,5–1,0, max
-        // 1,0–1,2). Só no modo overlay.
-        if self.cfg.modo == Modo::Overlay {
+        // 1,0–1,2). Só no modo overlay e no transplante (D-07).
+        if matches!(self.cfg.modo, Modo::Overlay | Modo::TransplanteIris) {
             for i in 0..2 {
                 let novo_min = self.rng.uniforme(0.5, 1.0);
                 let novo_max = self.rng.uniforme(1.0, 1.2);
@@ -2074,16 +2133,18 @@ impl Corretor {
                 alvo = 0.0;
             }
             // v0.5 — na pausa do contato, o alvo é zero: o olho volta
-            // ao natural (a rampa de 150 ms suaviza a saída).
-            if self.cfg.modo == Modo::Overlay
+            // ao natural (a rampa de 150 ms suaviza a saída). Overlay
+            // e transplante (D-07); warp/geometric não temporizam.
+            if matches!(self.cfg.modo, Modo::Overlay | Modo::TransplanteIris)
                 && self.cfg.temporizar_contato
                 && !self.em_contato
             {
                 alvo = 0.0;
             }
             // v0.7 (A60/A62) — fade do overlay, igual ao dele. Só no
-            // overlay: a rampa de 150 ms continua para warp/geometric.
-            if self.cfg.modo == Modo::Overlay {
+            // overlay e no transplante (D-07): a rampa de 150 ms
+            // continua para warp/geometric.
+            if matches!(self.cfg.modo, Modo::Overlay | Modo::TransplanteIris) {
                 let aberto = self.olho_aberto[i];
                 let reta = self.cabeca_reta;
                 self.fade[i].atualizar(alvo, dt, aberto, reta);
@@ -2097,7 +2158,9 @@ impl Corretor {
             let forca = self.forca_atual[i];
             let modo = self.cfg.modo;
             if forca < FORCA_MINIMA
-                || (modo != Modo::Overlay && giro[0].hypot(giro[1]) < GIRO_MINIMO)
+                || (modo != Modo::Overlay
+                    && modo != Modo::TransplanteIris
+                    && giro[0].hypot(giro[1]) < GIRO_MINIMO)
             {
                 self.mapas[i] = None;
                 let diametro = diametro_iris(p, i);
@@ -2130,6 +2193,39 @@ impl Corretor {
                     self.desenhar_overlay_olho(&mut saida, quadro, p, i, 0.7, 1.0, giro_caixa);
                     self.vezes_overlay_perfil += 1;
                     self.corrigiu_neste_quadro = true;
+                // Fase 2 — transplante em perfil a 0,7: o mesmo caso
+                // do overlay_perfil, com a textura real da íris. Sem
+                // isto o transplante ficava mudo nos vídeos de perfil
+                // (v03/v07: 0% aplicado, 0 gates) porque a `trava_geral`
+                // zera a força quando a cabeça vira — e o gate G4 do
+                // transplante é sobre o OLHAR, não sobre a cabeça, por
+                // isso não disparava. O gate G1–G7 continua a correr
+                // dentro do transplante; usa o mesmo `overlay_perfil`
+                // (paridade: um só comportamento de perfil).
+                } else if modo == Modo::TransplanteIris
+                    && self.cfg.overlay_perfil
+                    && self.em_contato
+                    && cabeca_travada
+                    && aberto
+                    && !coberto
+                    && diametro_ok
+                {
+                    let aplicado = self.desenhar_transplante_olho(
+                        &mut saida,
+                        quadro,
+                        p,
+                        i,
+                        0.7,
+                        1.0,
+                        giro_caixa,
+                        olhar_mag,
+                        dt,
+                        coberto,
+                        nativo,
+                    );
+                    if aplicado {
+                        self.corrigiu_neste_quadro = true;
+                    }
                 }
                 continue;
             }
@@ -2139,6 +2235,23 @@ impl Corretor {
                     let f = forca.clamp(0.0, 1.0);
                     self.desenhar_overlay_olho(&mut saida, quadro, p, i, f, alfa, giro_caixa);
                     true
+                }
+                Modo::TransplanteIris => {
+                    let alfa = self.fade[i].alfa.clamp(0.0, 1.0);
+                    let f = forca.clamp(0.0, 1.0);
+                    self.desenhar_transplante_olho(
+                        &mut saida,
+                        quadro,
+                        p,
+                        i,
+                        f,
+                        alfa,
+                        giro_caixa,
+                        olhar_mag,
+                        dt,
+                        coberto,
+                        nativo,
+                    )
                 }
                 Modo::Geometrico => self.girar_geometrico(&mut saida, quadro, p, i, giro_caixa),
                 Modo::Warp => {
@@ -2423,6 +2536,74 @@ impl Corretor {
             ),
         };
         overlay::desenhar_overlay(saida, quadro, p, i, forca, alfa, &self.cfg, &ctx);
+    }
+
+    /// Desenha o transplante de íris num olho (Path A, D-01–D-14), com
+    /// o contexto preenchido a partir do Corretor — espelho de
+    /// `desenhar_overlay_olho`. O desenho em si vive em
+    /// `transplante.rs`; aqui é só o adaptador + contadores
+    /// (`vezes_transplante` / `vezes_transplante_gate`, para a Fase 3
+    /// medir). Devolve `true` quando aplicou (para
+    /// `corrigiu_neste_quadro` e para o aviso B10 não disparar em
+    /// falso, como o geométrico já faz); com o gate fechado passa o
+    /// original — NÃO chama o overlay (D-08: o transplante não é o
+    /// plano B do warp, e o comportamento fica previsível e medível).
+    #[allow(clippy::too_many_arguments)]
+    fn desenhar_transplante_olho(
+        &mut self,
+        saida: &mut Quadro,
+        quadro: &Quadro,
+        p: &[Ponto],
+        i: usize,
+        forca: f64,
+        alfa: f64,
+        giro_caixa: f64,
+        olhar_mag: f64,
+        dt: f64,
+        coberto: bool,
+        nativo: Option<(&Quadro, &[Ponto])>,
+    ) -> bool {
+        let iris_idx = OLHOS[i].2;
+        let ctx = ContextoOverlay {
+            rolagem: self.rolagem,
+            giro_caixa,
+            pupila_escala: self.pupila[i].escala,
+            centro_iris_cal: self.centro_iris_cal,
+            aviso_luz_baixa: self.aviso_luz_baixa,
+            desloc_centrado: deslocamento_centrado(
+                self.rolagem,
+                p[iris_idx].y as f64,
+                quadro.altura,
+                &self.cfg,
+            ),
+        };
+        match desenhar_transplante(
+            saida,
+            quadro,
+            p,
+            i,
+            forca,
+            alfa,
+            &self.cfg,
+            &ctx,
+            nativo,
+            &mut self.transplante_estado[i],
+            self.olho_aberto[i],
+            coberto,
+            olhar_mag,
+            dt,
+        ) {
+            ResultadoTransplante::Aplicado => {
+                self.vezes_transplante += 1;
+                true
+            }
+            ResultadoTransplante::Gate(m) => {
+                self.vezes_transplante_gate += 1;
+                self.vezes_transplante_gate_motivos[m.indice()] += 1;
+                false
+            }
+            ResultadoTransplante::NaoAplicavel => false,
+        }
     }
 
     /// Recolhe uma amostra da calibração (o `_calibrar` do Python,

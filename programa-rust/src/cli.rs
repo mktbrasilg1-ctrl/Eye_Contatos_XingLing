@@ -66,7 +66,7 @@ pub fn imprimir_uso() {
          \n\
          \x20 --video CAMINHO        abre um video pre-gravado em vez da webcam\n\
          \x20 --camera N             indice da webcam (0-3; padrao: o do config)\n\
-         \x20 --modo MODO            warp | geometrico | overlay | desligado\n\
+         \x20 --modo MODO            warp | geometrico | overlay | transplante | desligado\n\
          \x20 --resolucao RES        baixa (2 MP) | media (3 MP) | alta (4 MP) | padrao\n\
          \x20 --previa-largura N     largura da previa (padrao 640; contingencia do p90:\n\
          \x20                        480, depois 320 — nunca duas janelas)\n\
@@ -109,9 +109,10 @@ fn modo_de_texto(texto: &str) -> Result<Modo, String> {
         "warp" => Ok(Modo::Warp),
         "geometric" | "geometrico" => Ok(Modo::Geometrico),
         "overlay" => Ok(Modo::Overlay),
+        "transplante" | "transplante_iris" => Ok(Modo::TransplanteIris),
         "desligado" | "off" => Ok(Modo::Desligado),
         outro => Err(format!(
-            "modo desconhecido: {outro} (validos: warp, geometrico, overlay, desligado)"
+            "modo desconhecido: {outro} (validos: warp, geometrico, overlay, transplante, desligado)"
         )),
     }
 }

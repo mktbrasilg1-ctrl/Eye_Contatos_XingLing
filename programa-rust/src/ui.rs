@@ -137,10 +137,11 @@ pub const LENTES_ORDEM: [Lente; 5] = [
 ];
 
 /// Ordem dos modos no ciclo da tecla V (o `MODOS` do Python).
-pub const MODOS_ORDEM: [Modo; 4] = [
+pub const MODOS_ORDEM: [Modo; 5] = [
     Modo::Warp,
     Modo::Geometrico,
     Modo::Overlay,
+    Modo::TransplanteIris,
     Modo::Desligado,
 ];
 
@@ -1003,6 +1004,11 @@ impl AppContatoVisual {
                 ui.radio_value(&mut desejo.modo, Modo::Warp, "Warp (modelo) (V)");
                 ui.radio_value(&mut desejo.modo, Modo::Geometrico, "Geométrico (leve) (V)");
                 ui.radio_value(&mut desejo.modo, Modo::Overlay, "Overlay (olhos AR) (V)");
+                ui.radio_value(
+                    &mut desejo.modo,
+                    Modo::TransplanteIris,
+                    "Transplante de íris (V)",
+                );
                 ui.radio_value(&mut desejo.modo, Modo::Desligado, "Desligado (V)");
                 // Perfil (B8: abre a mostrar o perfil ativo).
                 ui.label("Perfil de alcance (L):");
@@ -1195,6 +1201,7 @@ impl AppContatoVisual {
                         Modo::Warp => "warp",
                         Modo::Geometrico => "geometric",
                         Modo::Overlay => "overlay",
+                        Modo::TransplanteIris => "transplante",
                         Modo::Desligado => "desligado",
                     },
                     nome_estado(desejo.estado_contato)

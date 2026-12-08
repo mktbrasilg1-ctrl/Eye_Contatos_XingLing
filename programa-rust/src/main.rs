@@ -516,6 +516,7 @@ fn nome_modo(modo: Modo) -> &'static str {
         Modo::Warp => "warp",
         Modo::Geometrico => "geometric",
         Modo::Overlay => "overlay",
+        Modo::TransplanteIris => "transplante",
         Modo::Desligado => "desligado",
     }
 }
@@ -557,6 +558,12 @@ struct Programa {
     inicio: Instant,
     quadro_n: u64,
     pontos: Option<Vec<Ponto>>,
+    /// Landmarks NATIVOS da última detecção (antes de escalar para o
+    /// trabalho) — o transplante (Path A, D-01 opção C) amostra a
+    /// textura da íris daí. Guardam-se ao mesmo tempo que `pontos`,
+    /// por isso os dois ficam sempre sincronizados; sem detecção,
+    /// `None` (e o transplante cai para o quadro de trabalho).
+    pontos_nativos: Option<Vec<Ponto>>,
     /// Quadros sem rodar o detector (piso 1, v0.8 — com `pular == 0`
     /// o detector parava depois do aquecimento).
     pular: u32,
@@ -932,6 +939,11 @@ impl Programa {
             self.detector.detectar(quadro_nativo, ts_ms)?
         };
         // Nativo -> trabalho (o `escalar_pontos` de `tipos.rs`).
+        // Guardam-se os pontos nativos ANTES de escalar (D-01): o
+        // transplante amostra a íris daí, por referência, sem cópia
+        // de píxeis. Com `detectar_reduzido` os pontos já voltaram
+        // à escala nativa (× 1/escala) acima.
+        self.pontos_nativos = pontos.clone();
         let fx = self.larg_trab as f32 / quadro_nativo.largura as f32;
         let fy = self.alt_trab as f32 / quadro_nativo.altura as f32;
         if let Some(ps) = pontos.take() {
@@ -1192,8 +1204,20 @@ impl Programa {
             let corrigir_agora =
                 (ligado && contato_ligado) || calibrando || self.corretor.fade_ativo();
             let mut saida = if corrigir_agora {
-                self.corretor
-                    .corrigir(&quadro, self.pontos.as_deref(), tempo_s)
+                // Fonte nativa (D-01 opção C): o `bruto` vive no loop
+                // até `corrigir` retornar; os pontos nativos são os da
+                // mesma detecção que os de trabalho. Sem eles, o
+                // transplante amostra do quadro de trabalho.
+                let nativo = self
+                    .pontos_nativos
+                    .as_ref()
+                    .map(|pn| (&bruto, pn.as_slice()));
+                self.corretor.corrigir_com_fonte_nativa(
+                    &quadro,
+                    self.pontos.as_deref(),
+                    tempo_s,
+                    nativo,
+                )
             } else {
                 quadro.clone()
             };
@@ -1614,7 +1638,7 @@ fn executar_loop(
     println!("{}", virtual_cam.mensagem_estado());
     println!(
         "Teclas (clique na janela antes): C calibrar | G liga/desliga | V modo \
-         warp/geometric/overlay/desligado | H reflexo | O oclusao | A/B brilho auto | \
+         warp/geometric/overlay/transplante/desligado | H reflexo | O oclusao | A/B brilho auto | \
          T temporizar contato | +/- forca | L alcance | M meu modelo | R gravar/parar | \
          K apagar calibracao | I cor da iris | X/D tela dividida | S configuracoes | \
          E estado do contato (Semi/Full/No) | N contorno do rosto | Q sair (Esc tambem sai)"
@@ -1648,6 +1672,7 @@ fn executar_loop(
         inicio: agora,
         quadro_n: 0,
         pontos: None,
+        pontos_nativos: None,
         pular: pular_inicial,
         desde_auto: 0,
         auto_geometrico: false,

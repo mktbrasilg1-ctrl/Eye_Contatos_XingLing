@@ -195,6 +195,34 @@ pub struct Config {
 
     /// Estado do contato (Semi/No/Full) — nasce Semi, como o dele.
     pub estado_contato: EstadoContato,
+
+    // --- v1.1 (Path A — transplante de íris, REDESENHO_FASE1 §4.2) ---
+    /// Fonte de amostragem da textura da íris: `"nativo"` (D-01, o
+    /// quadro nativo + landmarks nativos, por referência) ou
+    /// `"trabalho"` (fallback: amostra do quadro de trabalho 640×480).
+    pub transplante_fonte: String,
+    /// Largura do halo do feather, gama 2–6, padrão 3 (o
+    /// `EyeSizeSensitivity` mapeado, §2.2; clamp −1→3, <2→2, >6→6).
+    pub transplante_sensibilidade: i32,
+    /// One Euro sobre centro + raio da íris (§3(h)).
+    pub transplante_one_euro: bool,
+    /// Correspondência de cor da íris transplantada com a de origem
+    /// (ganho RGB por canal sobre o disco, §3(i)).
+    pub transplante_cor_match: bool,
+    /// Quadro dador de referência — v2, por defeito desligado (D-11).
+    /// A v1 usa só a íris do quadro actual; este campo existe já para
+    /// a v2 não mudar o formato do `config.json`.
+    pub transplante_doador: bool,
+    /// G7 — piso do raio da íris (px, no quadro de trabalho): abaixo
+    /// disto o olho passa o original. Padrão 4,0 (o
+    /// `IRIS_RAIO_MIN_PX` do desenho, §3(g), calibrado na Fase 3 —
+    /// era 6,0; ver `RELATORIO_FASE3_MEDICAO.md`).
+    pub transplante_raio_min_px: f64,
+    /// G2 — desacordo máximo entre os dois diâmetros da íris (fração
+    /// da média): acima disto o olho passa o original. Padrão 0,40 (o
+    /// `IRIS_DIAM_DESACORDO_MAX` do desenho, §3(g), calibrado na
+    /// Fase 3 — era 0,25; ver `RELATORIO_FASE3_MEDICAO.md`).
+    pub transplante_diam_desacordo_max: f64,
 }
 
 impl Default for Config {
@@ -270,6 +298,13 @@ impl Default for Config {
             camera_virtual_backend: "auto".to_string(),
             camera_virtual_nome: None,
             estado_contato: EstadoContato::Semi,
+            transplante_fonte: "nativo".to_string(),
+            transplante_sensibilidade: 3,
+            transplante_one_euro: true,
+            transplante_cor_match: true,
+            transplante_doador: false,
+            transplante_raio_min_px: 4.0,
+            transplante_diam_desacordo_max: 0.40,
         }
     }
 }
@@ -293,7 +328,14 @@ impl Config {
                 cfg = lido;
             }
         }
-        if !matches!(cfg.modo, Modo::Warp | Modo::Geometrico | Modo::Overlay | Modo::Desligado) {
+        if !matches!(
+            cfg.modo,
+            Modo::Warp
+                | Modo::Geometrico
+                | Modo::Overlay
+                | Modo::TransplanteIris
+                | Modo::Desligado
+        ) {
             cfg.modo = Modo::Warp;
         }
         cfg

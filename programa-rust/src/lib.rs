@@ -15,5 +15,6 @@ pub mod deteccao;
 pub mod gravacao;
 pub mod overlay;
 pub mod tipos;
+pub mod transplante;
 pub mod ui;
 pub mod webcam;

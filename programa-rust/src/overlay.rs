@@ -761,13 +761,13 @@ pub fn desenhar_contorno(saida: &mut Quadro, p: &[Ponto]) {
 
 /// `0 abaixo de zero, 1 acima de total, suave entre os dois`
 /// (o `suavizar_subida` do Python, 548–552).
-fn suavizar_subida(x: f64, zero: f64, total: f64) -> f64 {
+pub(crate) fn suavizar_subida(x: f64, zero: f64, total: f64) -> f64 {
     let t = ((x - zero) / (total - zero)).clamp(0.0, 1.0);
     t * t * (3.0 - 2.0 * t)
 }
 
 /// Limita um vetor (dx, dy) à norma máxima (o teto do deslocamento).
-fn limitar_vetor(v: (f64, f64), maximo: f64) -> (f64, f64) {
+pub(crate) fn limitar_vetor(v: (f64, f64), maximo: f64) -> (f64, f64) {
     let norma = (v.0 * v.0 + v.1 * v.1).sqrt();
     if norma > maximo && norma > 0.0 {
         (v.0 * maximo / norma, v.1 * maximo / norma)
@@ -779,7 +779,7 @@ fn limitar_vetor(v: (f64, f64), maximo: f64) -> (f64, f64) {
 /// Retângulo reto da imagem que contém a caixa (inclinada) do olho
 /// (o `caixa_olho` do Python, 769–800). Devolve (x0, y0, x1, y1) ou
 /// `None` (olho demasiado pequeno). `giro_caixa` em graus (E3).
-fn caixa_olho(quadro: &Quadro, canto_a: Ponto, canto_b: Ponto, giro_caixa: f64) -> Option<(i32, i32, i32, i32)> {
+pub(crate) fn caixa_olho(quadro: &Quadro, canto_a: Ponto, canto_b: Ponto, giro_caixa: f64) -> Option<(i32, i32, i32, i32)> {
     let eixo = (
         canto_b.x as f64 - canto_a.x as f64,
         canto_b.y as f64 - canto_a.y as f64,
@@ -843,7 +843,7 @@ fn diametro_iris(p: &[Ponto], iris_idx: usize) -> f64 {
 /// Onde a íris deveria estar olhando para a câmera (o `_alvo_iris` do
 /// Python, 1645–1666). Devolve (alvo, raio, comp): o alvo em pixels, o
 /// raio do globo ocular e a largura do olho.
-fn alvo_iris(
+pub(crate) fn alvo_iris(
     p: &[Ponto],
     olho: (usize, usize, usize, usize, usize),
     cfg: &Config,
@@ -876,7 +876,7 @@ fn alvo_iris(
 /// pontos falharem. `expandir`: o `expandEyes` dele — ADITIVO
 /// (+0,25/+0,40 na esclera, +2,0 no offset da máscara; a íris não muda).
 #[allow(clippy::too_many_arguments)]
-fn mascara_olho(
+pub(crate) fn mascara_olho(
     p: &[Ponto],
     olho: usize,
     w_c: usize,
@@ -1018,7 +1018,7 @@ fn preencher_poligono(buf: &mut [f32], largura: usize, altura: usize, pts: &[(i3
 /// Blur gaussiano separável (o `cv2.GaussianBlur` do Python, sigma em
 /// pixels). Borda replicada, como o OpenCV (`BORDER_DEFAULT` aqui é
 /// aproximado por replicar — a diferença é sub-pixel na borda).
-fn blur_gaussiano(buf: &mut [f32], largura: usize, altura: usize, sigma: f32) {
+pub(crate) fn blur_gaussiano(buf: &mut [f32], largura: usize, altura: usize, sigma: f32) {
     if sigma <= 0.0 || largura == 0 || altura == 0 {
         return;
     }
@@ -1065,7 +1065,7 @@ fn blur_gaussiano(buf: &mut [f32], largura: usize, altura: usize, sigma: f32) {
 /// Rasteriza uma polilinha aberta com espessura (o `cv2.polylines` do
 /// Python, sem fechar) num buffer f32, com 1,0 na linha. A espessura
 /// é o diâmetro do carimbo circular ao longo da linha.
-fn rasterizar_polelinha_espessa(
+pub(crate) fn rasterizar_polelinha_espessa(
     buf: &mut [f32],
     largura: usize,
     altura: usize,
@@ -1147,7 +1147,7 @@ fn linha_bresenham(
 
 /// Amostra bilinear com a borda replicada (o `warpAffine` com
 /// `BORDER_REPLICATE` do Python). `x, y` em coordenadas do recorte.
-fn amostrar_bilinear(recorte: &[f32], largura: usize, altura: usize, x: f64, y: f64) -> [f32; 3] {
+pub(crate) fn amostrar_bilinear(recorte: &[f32], largura: usize, altura: usize, x: f64, y: f64) -> [f32; 3] {
     let x0 = x.floor();
     let y0 = y.floor();
     let fx = (x - x0) as f32;
@@ -1168,7 +1168,7 @@ fn amostrar_bilinear(recorte: &[f32], largura: usize, altura: usize, x: f64, y: 
 }
 
 /// Lê o recorte (x0, y0, w, h) do quadro para um buffer f32 RGB.
-fn ler_recorte_f32(quadro: &Quadro, x0: i32, y0: i32, w: usize, h: usize) -> Vec<f32> {
+pub(crate) fn ler_recorte_f32(quadro: &Quadro, x0: i32, y0: i32, w: usize, h: usize) -> Vec<f32> {
     let mut out = vec![0.0f32; w * h * 3];
     for y in 0..h {
         for x in 0..w {
@@ -1184,7 +1184,7 @@ fn ler_recorte_f32(quadro: &Quadro, x0: i32, y0: i32, w: usize, h: usize) -> Vec
 
 /// Mediana (o `np.median` do Python: com N par, a média dos dois meios).
 /// Ordena o vetor no lugar.
-fn mediana(valores: &mut [f32]) -> f32 {
+pub(crate) fn mediana(valores: &mut [f32]) -> f32 {
     if valores.is_empty() {
         return 0.0;
     }

@@ -73,6 +73,10 @@ pub enum Modo {
     Geometrico,
     /// Overlay AR em camadas (técnica dele: desenhar os olhos).
     Overlay,
+    /// Transplante de íris (Path A, técnica NOSSA: redesenhar os olhos
+    /// com a textura real da íris — amostragem + re-renderização, sem
+    /// modelo). Serde: `"transplante_iris"`.
+    TransplanteIris,
     /// Contato desligado (olhar natural, sem correção).
     Desligado,
 }
